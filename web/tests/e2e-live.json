@@ -1,0 +1,67 @@
+{
+  "steps": [
+    {
+      "name": "node createGame",
+      "seconds": 30.036,
+      "id": "16",
+      "tx": "0xa0a1bc017859aaaa1facd24d27e1764641d929bd39b1a7bedcf1f47f55f59042"
+    },
+    {
+      "name": "opened",
+      "seconds": 8.412,
+      "text": "Skip to game ◇ ◇ Mirrorhand How to play Practice Replay & Judge Sepolia · wallet offline Connect wallet Live on Sepolia · Game 16 A seat is waiting for you. Choose your move ↓ 0 / 14 turns 0 / 8 points ◉ 4 tokens ♡ 3 lives 14:34 left Join the same table Waiting for the invited partner to accept. Send them the invitation link below. Cards are dealt after they join. Invitation link Connect to accept Partner’s cards Not dealt yet … ◌ Not revealed Card 1 … ◌ Not revealed Card 2 Build the fireworks In rank order ◆ 2 ◆ 1 ◆ C 0 / 2 ● 2 ● 1 ● A 0 / 2 ▲ 2 ▲ 1 ▲ T 0 / 2 ■ 2 ■ 1 ■ B 0 / 2 Your cards Your partner can see these ◇ ◇ ◇ Only your partner knows Card 1 · selected No hints yet ◇ ◇ ◇ Only your partner knows Card 2 No hints yet Who sees what Partner’s hand You can read it Your hand Only your partner, until you play or discard a card: then that card is revealed to everyone Your wallet has no permission to decrypt your own hand (with an independent partner) Try to read my own card At the table Game created. Waiting for a partner. 0xa0a1…9042 ↗ Your move Card 1 selected Connect a player wallet to take a turn. Hint your partner ◆ C ● A ▲ T ■ B Rank 1 Rank 2 You are hinting about their 2 cards: Coral. Give hint · 1 token Play your card 1 Discard your card 1 Play the next rank to score. Discard to restore a token, up to 4. Mirrorhand · Built on trust. This project is not audited, endorsed or operated by Zama. Use at your own risk."
+    },
+    {
+      "name": "connected",
+      "seconds": 3.134,
+      "text": "Skip to game ◇ ◇ Mirrorhand How to play Practice Replay & Judge Sepolia · connected 0x4D49…8C20 Live on Sepolia · Game 16 A seat is waiting for you. Choose your move ↓ 0 / 14 turns 0 / 8 points ◉ 4 tokens ♡ 3 lives 14:31 left Join the same table Waiting for the invited partner to accept. Send them the invitation link below. Cards are dealt after they join. Accept invitation Invitation link Partner’s cards Not dealt yet … ◌ Not revealed Card 1 … ◌ Not revealed Card 2 Build the fireworks In rank order ◆ 2 ◆ 1 ◆ C 0 / 2 ● 2 ● 1 ● A 0 / 2 ▲ 2 ▲ 1 ▲ T 0 / 2 ■ 2 ■ 1 ■ B 0 / 2 Your cards Your partner can see these ◇ ◇ ◇ Only your partner knows Card 1 · selected No hints yet ◇ ◇ ◇ Only your partner knows Card 2 No hints yet Who sees what Partner’s hand You can read it Your hand Only your partner, until you play or discard a card: then that card is revealed to everyone Your wallet has no permission to decrypt your own hand (with an independent partner) Try to read my own card At the table Game created. Waiting for a partner. 0xa0a1…9042 ↗ Your move Card 1 selected Actions unlock after your partner accepts. Hint your partner ◆ C ● A ▲ T ■ B Rank 1 Rank 2 You are hinting about their 2 cards: Coral. Give hint · 1 token Play your card 1 Discard your card 1 Play the next rank to score. Discard to restore a token, up to 4. Mirrorhand · Built on trust. This project is not audited, endorsed or operated by Zama. Use at your own risk."
+    },
+    {
+      "name": "clicked accept",
+      "seconds": 0.038
+    },
+    {
+      "name": "after accept",
+      "seconds": 47.151,
+      "seen": true,
+      "text": "Skip to game ◇ ◇ Mirrorhand How to play Practice Replay & Judge Sepolia · connected 0x4D49…8C20 Live on Sepolia · Game 16 Your partner’s turn. Choose your move ↓ 0 / 14 turns 0 / 8 points ◉ 4 tokens ♡ 3 lives 9:20 left Partner’s cards You can see these B 2 ■ Blue · 2 Card 1 A 1 ● Amber · 1 Card 2 Build the fireworks In rank order ◆ 2 ◆ 1 ◆ C 0 / 2 ● 2 ● 1 ● A 0 / 2 ▲ 2 ▲ 1 ▲ T 0 / 2 ■ 2 ■ 1 ■ B 0 / 2 Your cards Your partner can see these ◇ ◇ ◇ Only your partner knows Card 1 · selected No hints yet ◇ ◇ ◇ Only your partner knows Card 2 No hints yet Who sees what Partner’s hand You can read it Your hand Only your partner, until you play or discard a card: then that card is revealed to everyone Your wallet has no permission to decrypt your own hand (with an independent partner) Try to read my own card Transaction receipts 0x4b79…98af ↗ 22.81 s transaction At the table Partner joined. Cards dealt. 0x4b79…98af ↗ Game created. Waiting for a partner. 0xa0a1…9042 ↗ Your move Card 1 selected Your partner is thinking. Your cards stay hidden. Hint your partner ◆ C ● A ▲ T ■ B Rank 1 Rank 2 You are hinting about their 2 cards: Coral. Their cards: card 1 does not match; card 2 does not match. Give hint · 1 token Play your card 1 Discard your card 1 Play the next rank to score. Discard to restore a token, up to 4. Mirrorhand · Built on trust. This project is not audited, endorsed or operated by Zama. Use at your own risk."
+    },
+    {
+      "name": "own-card click",
+      "seconds": 8.121,
+      "text": "Skip to game ◇ ◇ Mirrorhand How to play Practice Replay & Judge Sepolia · connected 0x4D49…8C20 Live on Sepolia · Game 16 Your partner’s turn. Choose your move ↓ 0 / 14 turns 0 / 8 points ◉ 4 tokens ♡ 3 lives 9:11 left Partner’s cards You can see these B 2 ■ Blue · 2 Card 1 A 1 ● Amber · 1 Card 2 Build the fireworks In rank order ◆ 2 ◆ 1 ◆ C 0 / 2 ● 2 ● 1 ● A 0 / 2 ▲ 2 ▲ 1 ▲ T 0 / 2 ■ 2 ■ 1 ■ B 0 / 2 Your cards Your partner can see these ◇ ◇ ◇ Only your partner knows Card 1 · selected No hints yet ◇ ◇ ◇ Only your partner knows Card 2 No hints yet Who sees what Partner’s hand You can read it Your hand Only your partner, until you play or discard a card: then that card is revealed to everyone Your wallet has no permission to decrypt your own hand (with an independent partner) Try to read my own card Your own card is private: your wallet has no permission to decrypt it. (A card becomes public only after you play or discard it.) Transaction receipts 0x4b79…98af ↗ 22.81 s transaction At the table Partner joined. Cards dealt. 0x4b79…98af ↗ Game created. Waiting for a partner. 0xa0a1…9042 ↗ Your move Card 1 selected Your partner is thinking. Your cards stay hidden. Hint your partner ◆ C ● A ▲ T ■ B Rank 1 Rank 2 You are hinting about their 2 cards: Coral. Their cards: card 1 does not match; card 2 does not match. Give hint · 1 token Play your card 1 Discard your card 1 Play the next rank to score. Discard to restore a token, up to 4. Mirrorhand · Built on trust. This project is not audited, endorsed or operated by Zama. Use at your own risk."
+    },
+    {
+      "name": "chain state",
+      "seconds": 3.78,
+      "status": 2,
+      "turn": 0
+    },
+    {
+      "name": "node hint sent",
+      "seconds": 34.032,
+      "tx": "0x0682db88d164b80c005924a9f5c354c06858327aad827898d41327568368ef0e"
+    },
+    {
+      "name": "after hint",
+      "seconds": 30.139,
+      "text": "Skip to game ◇ ◇ Mirrorhand How to play Practice Replay & Judge Sepolia · connected 0x4D49…8C20 Live on Sepolia · Game 16 Your turn. Trust your teammate. Choose your move ↓ 1 / 14 turns 0 / 8 points ◉ 3 tokens ♡ 3 lives 9:04 left Partner’s cards You can see these B 2 ■ Blue · 2 Card 1 A 1 ● Amber · 1 Card 2 Build the fireworks In rank order ◆ 2 ◆ 1 ◆ C 0 / 2 ● 2 ● 1 ● A 0 / 2 ▲ 2 ▲ 1 ▲ T 0 / 2 ■ 2 ■ 1 ■ B 0 / 2 Your cards Your partner can see these ◇ ◇ ◇ Only your partner knows Card 1 · selected ◆ Coral ◇ ◇ ◇ Only your partner knows Card 2 ◆ Coral Who sees what Partner’s hand You can read it Your hand Only your partner, until you play or discard a card: then that card is revealed to everyone Your wallet has no permission to decrypt your own hand (with an independent partner) Try to read my own card Your own card is private: your wallet has no permission to decrypt it. (A card becomes public only after you play or discard it.) Transaction receipts 0x4b79…98af ↗ 22.81 s transaction At the table Partner hinted Coral. 0x0682…ef0e ↗ Partner joined. Cards dealt. 0x4b79…98af ↗ Game created. Waiting for a partner. 0xa0a1…9042 ↗ Your move Card 1 selected Choose a hint, or select one of your face-down cards. Hint your partner ◆ C ● A ▲ T ■ B Rank 1 Rank 2 You are hinting about their 2 cards: Coral. Their cards: card 1 does not match; card 2 does not match. Give hint · 1 token Play your card 1 Discard your card 1 Play the next rank to score. Discard to restore a token, up to 4. Mirrorhand · Built on trust. This project is not audited, endorsed or operated by Zama. Use at your own risk.",
+      "reqs": [
+        "eth_chainId",
+        "eth_accounts",
+        "eth_chainId",
+        "eth_chainId",
+        "eth_chainId",
+        "eth_accounts",
+        "eth_chainId",
+        "eth_chainId",
+        "eth_chainId",
+        "eth_accounts",
+        "eth_chainId",
+        "eth_chainId"
+      ]
+    }
+  ],
+  "errors": [],
+  "gameId": "16"
+}

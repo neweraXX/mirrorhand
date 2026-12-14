@@ -1,0 +1,119 @@
+{
+  "startedAt": "2026-12-13T09:44:57.048Z",
+  "finishedAt": "2026-12-13T09:46:41.424Z",
+  "status": "PASS",
+  "chainId": 11155111,
+  "contract": "0xF3dB2969403e10aB9Fd1A56A152F7EA1769D2913",
+  "gameId": "2",
+  "eventKinds": [
+    "GameCreated",
+    "GameAccepted",
+    "Hinted",
+    "Declared",
+    "Resolved"
+  ],
+  "steps": [
+    {
+      "name": "connect two Sepolia wallets",
+      "status": "PASS",
+      "seconds": 0.922599334
+    },
+    {
+      "name": "createGame A",
+      "status": "PASS",
+      "tx": {
+        "hash": "0x21d9689c61bc74a32fda96538d0be0314762bbc0e17e22bf3cca7c2babb7f201",
+        "gasUsed": "361148",
+        "seconds": 19.105192549999998
+      },
+      "seconds": 19.110619092
+    },
+    {
+      "name": "acceptGame B",
+      "status": "PASS",
+      "tx": {
+        "hash": "0x72d1748314f5c5e745097ba587d02fbe9c1fd9aa0bcbd14d60a3aef217db6f5b",
+        "gasUsed": "1509301",
+        "seconds": 10.948517464000004
+      },
+      "seconds": 10.95043938
+    },
+    {
+      "name": "A decryptPartnerHand",
+      "status": "PASS",
+      "seconds": 7.394137837000002
+    },
+    {
+      "name": "B decryptPartnerHand",
+      "status": "PASS",
+      "seconds": 5.0058969599999985
+    },
+    {
+      "name": "A own card 0 denied",
+      "status": "PASS",
+      "seconds": 1.4069858749999984
+    },
+    {
+      "name": "A own card 1 denied",
+      "status": "PASS",
+      "seconds": 1.4434581249999974
+    },
+    {
+      "name": "B own card 0 denied",
+      "status": "PASS",
+      "seconds": 1.6303297929999971
+    },
+    {
+      "name": "B own card 1 denied",
+      "status": "PASS",
+      "seconds": 1.8039917920000008
+    },
+    {
+      "name": "hint A to B",
+      "status": "PASS",
+      "tx": {
+        "hash": "0xbda2a1f00136a1b2c6017436e5fa0d04612bb66b627995d44c613e1500214cb2",
+        "gasUsed": "840027",
+        "seconds": 15.283048007000005
+      },
+      "seconds": 15.284825215999998
+    },
+    {
+      "name": "B decryptMyHints",
+      "status": "PASS",
+      "seconds": 5.941119793999999
+    },
+    {
+      "name": "declare B discard slot 0",
+      "status": "PASS",
+      "tx": {
+        "hash": "0x7d363f074c6c7290fbedbd7c38b912f39a4c8fe5890a01fdecf41169f1861da0",
+        "gasUsed": "403477",
+        "seconds": 10.684199255
+      },
+      "seconds": 10.685727046999993
+    },
+    {
+      "name": "resolve A",
+      "status": "PASS",
+      "tx": {
+        "hash": "0x2c88ff0ff3d64fd17e8b7ac8e97a79fb64cc599f8b93a52ad1077f9608ebaa0f",
+        "gasUsed": "817606",
+        "seconds": 14.883612922999994,
+        "decryptSeconds": 3.860162626999998
+      },
+      "decryptSeconds": 3.860162626999998,
+      "seconds": 19.307621257999998
+    },
+    {
+      "name": "check replacement and cleared hint",
+      "status": "PASS",
+      "seconds": 2.968354959999997
+    },
+    {
+      "name": "getEvents",
+      "status": "PASS",
+      "seconds": 0.4796834579999995
+    }
+  ]
+}

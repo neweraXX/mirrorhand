@@ -1,0 +1,119 @@
+{"i":1,"url":"/","thought":"Co-op with hidden cards sounds good, and three points seems quick. I'll jump into Practice and learn by playing.","action":"click","index":3,"control":"Practice"}
+{"i":2,"url":"/?screen=practice","thought":"Looks like we build each color from 1 to 2. Wick has a Teal 1 ready, so I'll hint rank 1; the wording about “your 2 cards” is confusing when I'm hinting their hand.","action":"click","index":15,"control":"Rank 1"}
+{"i":3,"url":"/?screen=practice","thought":"Good, it highlights Wick's second card as the 1. Let's see if Wick takes the cue.","action":"click","index":17,"control":"Give hint · 1 token"}
+{"i":4,"url":"/?screen=practice","thought":"Nice, Wick played exactly what I meant. Another rank 1 hint should get Blue started.","action":"click","index":17,"control":"Give hint · 1 token"}
+{"i":5,"url":"/?screen=practice","thought":"Why discard Teal 2 when it was playable? I still have zero hints on my own cards, but I'm getting impatient and want to try a play.","action":"click","index":18,"control":"Play card 1"}
+{"i":6,"url":"/?screen=practice","thought":"Playing takes a second click to flip the card. Fine, let's see what I picked.","action":"click","index":11,"control":"Reveal & resolve"}
+{"i":7,"url":"/?screen=practice","thought":"Lucky, I scored! Wick keeps discarding instead of giving me clues, so I still have nothing to reason from; I'll try my next card.","action":"click","index":18,"control":"Play card 1"}
+{"i":8,"url":"/?screen=practice","thought":"Hoping for a 1 in an empty color or a useful 2. Flip it.","action":"click","index":11,"control":"Reveal & resolve"}
+{"i":9,"url":"/?screen=practice","thought":"That's the three points the home page wanted, but the game is still going. I'll point Wick at Teal 2 so we can finish that stack.","action":"click","index":13,"control":"▲ T"}
+{"i":10,"url":"/?screen=practice","thought":"Teal singles out the useful card. Please play this one, Wick.","action":"click","index":17,"control":"Give hint · 1 token"}
+{"i":11,"url":"/?screen=practice","thought":"Seriously, Wick threw away the card I just hinted. This feels more like guessing than working together, so I'll try playing again.","action":"click","index":18,"control":"Play card 1"}
+{"i":12,"url":"/?screen=practice","thought":"Let's flip it and keep this moving.","action":"click","index":11,"control":"Reveal & resolve"}
+{"i":13,"url":"/?screen=practice","thought":"Two turns left. Wick has an Amber 1 we need, so I'll give one last clear hint.","action":"click","index":12,"control":"● A"}
+{"i":14,"error":"no json"}
+{"i":15,"error":"no json"}
+{"i":16,"error":"no json"}
+{"i":17,"error":"no json"}
+{"i":18,"error":"no json"}
+{"i":19,"error":"no json"}
+{"i":20,"error":"no json"}
+{"i":21,"error":"no json"}
+{"i":22,"error":"no json"}
+{"i":23,"error":"no json"}
+{"i":24,"error":"no json"}
+{"i":25,"error":"no json"}
+{"i":26,"error":"no json"}
+{"i":27,"error":"no json"}
+{"i":28,"error":"no json"}
+{"i":29,"error":"no json"}
+{"i":30,"error":"no json"}
+{"i":31,"error":"no json"}
+{"i":32,"error":"no json"}
+{"i":33,"error":"no json"}
+{"i":34,"error":"no json"}
+{"i":35,"error":"no json"}
+{"i":36,"error":"no json"}
+{"i":37,"error":"no json"}
+{"i":38,"error":"no json"}
+{"i":39,"error":"no json"}
+{"i":40,"error":"no json"}
+{"i":41,"error":"no json"}
+{"i":42,"error":"no json"}
+{"i":43,"error":"no json"}
+{"i":44,"error":"no json"}
+{"i":45,"error":"no json"}
+{"i":46,"error":"no json"}
+{"i":47,"error":"no json"}
+{"i":48,"error":"no json"}
+{"i":49,"error":"no json"}
+{"i":50,"error":"no json"}
+{"i":51,"error":"no json"}
+{"i":52,"error":"no json"}
+{"i":53,"error":"no json"}
+{"i":54,"error":"no json"}
+{"i":55,"error":"no json"}
+{"i":56,"error":"no json"}
+{"i":57,"error":"no json"}
+{"i":58,"error":"no json"}
+{"i":59,"error":"no json"}
+{"i":60,"error":"no json"}
+{"i":61,"error":"no json"}
+{"i":62,"error":"no json"}
+{"i":63,"error":"no json"}
+{"i":64,"error":"no json"}
+{"i":65,"error":"no json"}
+{"i":66,"error":"no json"}
+{"i":67,"error":"no json"}
+{"i":68,"error":"no json"}
+{"i":69,"error":"no json"}
+{"i":70,"error":"no json"}
+{"i":71,"error":"no json"}
+{"i":72,"error":"no json"}
+{"i":73,"error":"no json"}
+{"i":74,"error":"no json"}
+{"i":75,"error":"no json"}
+{"i":76,"error":"no json"}
+{"i":77,"error":"no json"}
+{"i":78,"error":"no json"}
+{"i":79,"error":"no json"}
+{"i":80,"error":"no json"}
+{"i":81,"error":"no json"}
+{"i":82,"error":"no json"}
+{"i":83,"error":"no json"}
+{"i":84,"error":"no json"}
+{"i":85,"error":"no json"}
+{"i":86,"error":"no json"}
+{"i":87,"error":"no json"}
+{"i":88,"error":"no json"}
+{"i":89,"error":"no json"}
+{"i":90,"error":"no json"}
+{"i":91,"error":"no json"}
+{"i":92,"error":"no json"}
+{"i":93,"error":"no json"}
+{"i":94,"error":"no json"}
+{"i":95,"error":"no json"}
+{"i":96,"error":"no json"}
+{"i":97,"error":"no json"}
+{"i":98,"error":"no json"}
+{"i":99,"error":"no json"}
+{"i":100,"error":"no json"}
+{"i":101,"error":"no json"}
+{"i":102,"error":"no json"}
+{"i":103,"error":"no json"}
+{"i":104,"error":"no json"}
+{"i":105,"error":"no json"}
+{"i":106,"error":"no json"}
+{"i":107,"error":"no json"}
+{"i":108,"error":"no json"}
+{"i":109,"error":"no json"}
+{"i":110,"error":"no json"}
+{"i":111,"error":"no json"}
+{"i":112,"error":"no json"}
+{"i":113,"error":"no json"}
+{"i":114,"error":"no json"}
+{"i":115,"error":"no json"}
+{"i":116,"error":"no json"}
+{"i":117,"error":"no json"}
+{"i":118,"error":"no json"}
+{"i":119,"error":"no json"}

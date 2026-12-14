@@ -1,0 +1,6 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": { "types": ["node", "mocha"] },
+  "include": ["../src/chain", "../src/config.ts", "./*.ts"],
+  "ts-node": { "esm": true, "experimentalSpecifierResolution": "node", "experimentalResolver": true }
+}

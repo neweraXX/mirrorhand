@@ -1,0 +1,418 @@
+[
+  {
+    "label": "Text / canvas",
+    "foreground": "#202127",
+    "background": "#f0f0f3",
+    "ratio": 14.113,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "Secondary / canvas",
+    "foreground": "#555866",
+    "background": "#f0f0f3",
+    "ratio": 6.208,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "Text / surface",
+    "foreground": "#202127",
+    "background": "#fff",
+    "ratio": 16.052,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "Secondary / surface",
+    "foreground": "#555866",
+    "background": "#fff",
+    "ratio": 7.061,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "Text / selected",
+    "foreground": "#202127",
+    "background": "#eef0fb",
+    "ratio": 14.135,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "Secondary / selected",
+    "foreground": "#555866",
+    "background": "#eef0fb",
+    "ratio": 6.218,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "Text / #e3e4eb",
+    "foreground": "#202127",
+    "background": "#e3e4eb",
+    "ratio": 12.661,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "Secondary / #e3e4eb",
+    "foreground": "#555866",
+    "background": "#e3e4eb",
+    "ratio": 5.569,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "Text / #e2eee6",
+    "foreground": "#202127",
+    "background": "#e2eee6",
+    "ratio": 13.458,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "Secondary / #e2eee6",
+    "foreground": "#555866",
+    "background": "#e2eee6",
+    "ratio": 5.92,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "Text / #e6e7ed",
+    "foreground": "#202127",
+    "background": "#e6e7ed",
+    "ratio": 13.008,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "Secondary / #e6e7ed",
+    "foreground": "#555866",
+    "background": "#e6e7ed",
+    "ratio": 5.722,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "Text / #ededf1",
+    "foreground": "#202127",
+    "background": "#ededf1",
+    "ratio": 13.747,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "Secondary / #ededf1",
+    "foreground": "#555866",
+    "background": "#ededf1",
+    "ratio": 6.047,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "Text / #e2e4ee",
+    "foreground": "#202127",
+    "background": "#e2e4ee",
+    "ratio": 12.662,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "Secondary / #e2e4ee",
+    "foreground": "#555866",
+    "background": "#e2e4ee",
+    "ratio": 5.57,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "Primary button",
+    "foreground": "#ffffff",
+    "background": "#425ac6",
+    "ratio": 5.984,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "Primary hover",
+    "foreground": "#ffffff",
+    "background": "#3449a5",
+    "ratio": 7.947,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "Card back",
+    "foreground": "#ffffff",
+    "background": "#292d4a",
+    "ratio": 13.388,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "Link",
+    "foreground": "#30479f",
+    "background": "#f0f0f3",
+    "ratio": 7.305,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "Link on white",
+    "foreground": "#30479f",
+    "background": "#fff",
+    "ratio": 8.308,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "Mock banner",
+    "foreground": "#343c69",
+    "background": "#e5e8f6",
+    "ratio": 8.618,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "Hint label",
+    "foreground": "#343c69",
+    "background": "#eef0fb",
+    "ratio": 9.263,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "Error message",
+    "foreground": "#7f3030",
+    "background": "#fff1f0",
+    "ratio": 8.063,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "Error text",
+    "foreground": "#983b3b",
+    "background": "#f0f0f3",
+    "ratio": 6.106,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "Win symbol",
+    "foreground": "#31644b",
+    "background": "#e2eee6",
+    "ratio": 5.763,
+    "minimum": 3,
+    "pass": true
+  },
+  {
+    "label": "Control boundary / canvas",
+    "foreground": "#7b7e8d",
+    "background": "#f0f0f3",
+    "ratio": 3.543,
+    "minimum": 3,
+    "pass": true
+  },
+  {
+    "label": "Focus / canvas",
+    "foreground": "#425ac6",
+    "background": "#f0f0f3",
+    "ratio": 5.261,
+    "minimum": 3,
+    "pass": true
+  },
+  {
+    "label": "Control boundary / surface",
+    "foreground": "#7b7e8d",
+    "background": "#fff",
+    "ratio": 4.03,
+    "minimum": 3,
+    "pass": true
+  },
+  {
+    "label": "Focus / surface",
+    "foreground": "#425ac6",
+    "background": "#fff",
+    "ratio": 5.984,
+    "minimum": 3,
+    "pass": true
+  },
+  {
+    "label": "Control boundary / selected",
+    "foreground": "#7b7e8d",
+    "background": "#eef0fb",
+    "ratio": 3.549,
+    "minimum": 3,
+    "pass": true
+  },
+  {
+    "label": "Focus / selected",
+    "foreground": "#425ac6",
+    "background": "#eef0fb",
+    "ratio": 5.269,
+    "minimum": 3,
+    "pass": true
+  },
+  {
+    "label": "coral text and shape / surface",
+    "foreground": "#a73d3d",
+    "background": "#fff",
+    "ratio": 6.217,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "coral text and shape / #fcf0ef",
+    "foreground": "#a73d3d",
+    "background": "#fcf0ef",
+    "ratio": 5.58,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "coral text and shape / selected",
+    "foreground": "#a73d3d",
+    "background": "#eef0fb",
+    "ratio": 5.474,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "coral text and shape / #e3e4eb",
+    "foreground": "#a73d3d",
+    "background": "#e3e4eb",
+    "ratio": 4.903,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "coral raised firework",
+    "foreground": "#ffffff",
+    "background": "#a73d3d",
+    "ratio": 6.217,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "amber text and shape / surface",
+    "foreground": "#825a0b",
+    "background": "#fff",
+    "ratio": 6.147,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "amber text and shape / #fcf5e5",
+    "foreground": "#825a0b",
+    "background": "#fcf5e5",
+    "ratio": 5.658,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "amber text and shape / selected",
+    "foreground": "#825a0b",
+    "background": "#eef0fb",
+    "ratio": 5.413,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "amber text and shape / #e3e4eb",
+    "foreground": "#825a0b",
+    "background": "#e3e4eb",
+    "ratio": 4.848,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "amber raised firework",
+    "foreground": "#ffffff",
+    "background": "#825a0b",
+    "ratio": 6.147,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "teal text and shape / surface",
+    "foreground": "#187268",
+    "background": "#fff",
+    "ratio": 5.76,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "teal text and shape / #edf7f4",
+    "foreground": "#187268",
+    "background": "#edf7f4",
+    "ratio": 5.27,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "teal text and shape / selected",
+    "foreground": "#187268",
+    "background": "#eef0fb",
+    "ratio": 5.072,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "teal text and shape / #e3e4eb",
+    "foreground": "#187268",
+    "background": "#e3e4eb",
+    "ratio": 4.543,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "teal raised firework",
+    "foreground": "#ffffff",
+    "background": "#187268",
+    "ratio": 5.76,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "blue text and shape / surface",
+    "foreground": "#315eb3",
+    "background": "#fff",
+    "ratio": 6.208,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "blue text and shape / #eef3fc",
+    "foreground": "#315eb3",
+    "background": "#eef3fc",
+    "ratio": 5.576,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "blue text and shape / selected",
+    "foreground": "#315eb3",
+    "background": "#eef0fb",
+    "ratio": 5.467,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "blue text and shape / #e3e4eb",
+    "foreground": "#315eb3",
+    "background": "#e3e4eb",
+    "ratio": 4.897,
+    "minimum": 4.5,
+    "pass": true
+  },
+  {
+    "label": "blue raised firework",
+    "foreground": "#ffffff",
+    "background": "#315eb3",
+    "ratio": 6.208,
+    "minimum": 4.5,
+    "pass": true
+  }
+]

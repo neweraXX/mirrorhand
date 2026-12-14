@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "lib": ["es2022", "dom"],
+    // SDK 3.9.2 bundles optional query-core types and an invalid library declaration.
+    // Keep strict checking of this script; do not install an unused query adapter.
+    "skipLibCheck": true,
+    "noEmit": true
+  },
+  "files": [],
+  "include": ["spike.ts"]
+}

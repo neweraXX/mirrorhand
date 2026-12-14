@@ -1,0 +1,4 @@
+Compiled 8 Solidity files successfully (evm target: cancun).
+Killed
+
+TEST exit=137 seconds=39.555

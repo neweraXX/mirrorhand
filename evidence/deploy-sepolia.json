@@ -1,0 +1,20 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "contract": "0xF3dB2969403e10aB9Fd1A56A152F7EA1769D2913",
+  "deployer": "0xBE8BCFBB873497E1E9D51dA7E4d9DC6Eced8ebbf",
+  "txHash": "0x2fafa8a5500bfa736b69b2fc702bcf988e95bd01f8917e20d7d31d13504e2a04",
+  "block": 12328217,
+  "gasUsed": "16716491",
+  "windows": {
+    "accept": "900",
+    "turn": "600",
+    "pending": "300"
+  },
+  "rules": {
+    "turns": "14",
+    "winScore": "3",
+    "maxTokens": "4"
+  },
+  "at": "2026-12-13T09:34:52.369Z"
+}

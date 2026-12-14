@@ -1,0 +1,55 @@
+
+
+  FHECounter
+    ✔ encrypted count should be uninitialized after deployment
+    ✔ increment the counter by 1 (56ms)
+    ✔ decrement the counter by 1
+
+  FHECounterSepolia
+    - increment the counter by 1
+
+  Mirrorhand spike (mock only)
+HCU start: global=92000 depth=23000 gas=418486
+ACL owner=0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 slot=0: other=10; owner DENIED: User 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 is not authorized to user decrypt handle 0x16afc13e38e555e791606103ff93e5930917573178ff0000000000007a690200!
+ACL owner=0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 slot=1: other=8; owner DENIED: User 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 is not authorized to user decrypt handle 0x26f2f68937a13184732d26e43032e5b783c89fac67ff0000000000007a690200!
+ACL owner=0x70997970C51812dc3A010C7d01b50e0d17dc79C8 slot=0: other=5; owner DENIED: User 0x70997970C51812dc3A010C7d01b50e0d17dc79C8 is not authorized to user decrypt handle 0x7443e407a62e98323d2d37be338fabc3da78406663ff0000000000007a690200!
+ACL owner=0x70997970C51812dc3A010C7d01b50e0d17dc79C8 slot=1: other=12; owner DENIED: User 0x70997970C51812dc3A010C7d01b50e0d17dc79C8 is not authorized to user decrypt handle 0xa5fd4cb70c2af388bb9a7437de874ab9f9277288c8ff0000000000007a690200!
+ACL: B decrypts A; A userDecrypt DENIED; A decrypts B; B userDecrypt DENIED
+    ✔ Q1 reversed ACL: other player decrypts; owner and outsider are denied (80ms)
+HCU start: global=92000 depth=23000 gas=401386
+RANDOM {"round":0,"transaction":"0x51919ef159c97405e993748389d3356f307fff95a39d311087810cb31a6fcb56","values":["14","6","2","7"],"seeds":["0x0eb2c8c6aa6fa75fce0ec27c16e452c0","0x1704fa639fe6770b9819c4e6d95258f6","0x73df5f6eb84923463e841f359310a464","0xac6afa76e9e2ac0feb88a6d0fff2295c"],"handles":["0x94ea02b6c2a32e9ad1ddf3e8ba1dc9c667bdf18352ff0000000000007a690200","0xdfe8814873c7e5cc40c302fa07c4553612db4346e9ff0000000000007a690200","0x18944d87fdf468ece574237300baf8f10c37fd9ad6ff0000000000007a690200","0x67458353367baa8de7a4feb4b31895573f8fff60beff0000000000007a690200"]}
+HCU start: global=92000 depth=23000 gas=401386
+RANDOM {"round":1,"transaction":"0xe2c0063f9294014bae7615d5facb74715b4364165fd80f4da6ca426fc7f82acc","values":["5","7","4","7"],"seeds":["0xa3d092f21077c17212968cfcba3ee36a","0xf1e0aafcad868cec32ec1ca26e539b01","0xd2a6cac93d9c8e87d83b9aecd8c0350e","0x9c66dfd19817235d7151b9058623d368"],"handles":["0x7cf341f697365b4aaa8afa7fbb6dbc844d7c37fefbff0000000000007a690200","0x26937d5dded98dfe7c28b5d8fddf7becb8a03d98f3ff0000000000007a690200","0x719d4be5076370a5edcfa5ed9c347c9518f5a2ec70ff0000000000007a690200","0x890b574e5b14fbb1d96ad50d8edd4816b9c6771faeff0000000000007a690200"]}
+HCU start: global=92000 depth=23000 gas=401386
+RANDOM {"round":2,"transaction":"0x2cd5092c6dbd58ddef8990747bb97803d815f8a403f30f65b43ae30b62cd44f0","values":["14","3","4","3"],"seeds":["0x2f6ae028cef247faf643f28cde2ce668","0x5356e8b79dde89dfd8d9a7095d4000b1","0x8e4e4740aa459125ff0be1b4b6750196","0xebce97fe2ea1b156a64f20c9e34cc642"],"handles":["0x2faeb7595e809da84c5e13edf319771ebbff78e8ffff0000000000007a690200","0x183b7c7ff67e464a7e95b0a38449660be71ebb56ecff0000000000007a690200","0x809e508ca0c87fd67db4b9ab9fded450208ae6dd13ff0000000000007a690200","0xd2ea398c72b489f92ff019a1a3a09c1ee0d45b1f2eff0000000000007a690200"]}
+    ✔ Q2 four contract-generated bounded random handles per deal, fresh seeds across deals (227ms)
+HCU start: global=92000 depth=23000 gas=401386
+HCU hint.color: global=174000 depth=87000 gas=240757
+HCU hint.color: global=174000 depth=87000 gas=206569
+HCU hint.color: global=174000 depth=87000 gas=206569
+HCU hint.color: global=174000 depth=87000 gas=206569
+    ✔ truthful color hints grant only matching ebools to receiver (212ms)
+HCU start: global=92000 depth=23000 gas=401386
+HCU hint.rank: global=172000 depth=86000 gas=240975
+HCU hint.rank: global=172000 depth=86000 gas=206787
+HCU hint.rank: global=172000 depth=86000 gas=206787
+HCU hint.rank: global=172000 depth=86000 gas=206787
+    ✔ truthful rank hints grant only matching ebools to receiver (262ms)
+HCU start: global=92000 depth=23000 gas=401386
+HCU play: global=0 depth=0 gas=110600
+HCU finalizePlay: global=23000 depth=23000 gas=183245
+HCU play: global=0 depth=0 gas=110600
+HCU finalizePlay: global=23000 depth=23000 gas=183245
+PUBLIC: valid proof accepted; invalid proof, altered cleartext, duplicate finalize and stale-handle proof DENIED; replacement ACL verified
+    ✔ Q4 public decrypt -> checkSignatures; rejects invalid proof, tampering and both replay forms (131ms)
+HCU start: global=92000 depth=23000 gas=401386
+HCU play: global=0 depth=0 gas=110600
+    ✔ rejects impersonated/self-target hints, foreign callbacks, invalid slots and actions while pending
+
+
+  9 passing (1s)
+  1 pending
+
+This hardhat test suite can only run on Sepolia Testnet
+
+TEST exit=0 seconds=3.753

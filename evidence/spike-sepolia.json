@@ -1,0 +1,533 @@
+{
+  "startedAt": "2026-12-12T11:22:16.137Z",
+  "finishedAt": "2026-12-12T11:23:47.104Z",
+  "chainId": 11155111,
+  "sdkVersion": "3.9.2",
+  "hcu": "không đo",
+  "notes": [
+    "No encrypted client input: contract uses FHE.randEuint8(16).",
+    "Separate in-memory SDK stores per wallet; no shared cleartext cache.",
+    "User timings include SDK ACL checks and signing if needed; initial permits measured separately.",
+    "NotEntitledError is an SDK on-chain ACL precheck denial, not a relayer round-trip.",
+    "First successful decrypt may include WASM/key initialization; no manual retry or warm-up.",
+    "Errors retain original messages/causes except exact known secrets are redacted."
+  ],
+  "addresses": {
+    "A": "0xBE8BCFBB873497E1E9D51dA7E4d9DC6Eced8ebbf",
+    "B": "0x4D49bd47aCE3e6CB8554BBC309f17FAD74Ea8C20",
+    "outsider": "0x253793A0502367F8130622dCa1330bF233616e05",
+    "contract": "0xD40c93ebDAad21De7284CDCc7A49fb3Ff4482c1f"
+  },
+  "artifact": {
+    "path": "artifacts/contracts/spike/MirrorhandSpike.sol/MirrorhandSpike.json",
+    "sha256": "3f472f4d82d36c6e3cd1dc0e4323382582105a5d97f225a200a4878ebe5971e5"
+  },
+  "steps": [
+    {
+      "name": "setup",
+      "kind": "setup",
+      "startedAt": "2026-12-12T11:22:16.137Z",
+      "status": "PASS",
+      "data": {
+        "A": "0xBE8BCFBB873497E1E9D51dA7E4d9DC6Eced8ebbf",
+        "B": "0x4D49bd47aCE3e6CB8554BBC309f17FAD74Ea8C20",
+        "outsider": "0x253793A0502367F8130622dCa1330bF233616e05",
+        "generatedB": false
+      },
+      "durationMs": 364.366,
+      "durationSeconds": 0.36436599999999997
+    },
+    {
+      "name": "load artifact",
+      "kind": "setup",
+      "startedAt": "2026-12-12T11:22:16.503Z",
+      "status": "PASS",
+      "data": {
+        "path": "artifacts/contracts/spike/MirrorhandSpike.sol/MirrorhandSpike.json",
+        "sha256": "3f472f4d82d36c6e3cd1dc0e4323382582105a5d97f225a200a4878ebe5971e5"
+      },
+      "durationMs": 0.486,
+      "durationSeconds": 0.000486
+    },
+    {
+      "name": "deploy MirrorhandSpike",
+      "kind": "tx",
+      "startedAt": "2026-12-12T11:22:16.504Z",
+      "status": "PASS",
+      "txHash": "0x057cd7c4d280f1eb57979d7ffe852a869a840f10884872fd61e241d923db50fe",
+      "gasUsed": "9866154",
+      "blockNumber": 12321995,
+      "durationMs": 11008.373,
+      "durationSeconds": 11.008372999999999
+    },
+    {
+      "name": "start(A,B) by A",
+      "kind": "tx",
+      "startedAt": "2026-12-12T11:22:27.517Z",
+      "status": "PASS",
+      "txHash": "0x7371adb422073408765abd38dca64b2ddad1ef49c9cd092965c9e8650bb7a92b",
+      "gasUsed": "1602962",
+      "blockNumber": 12321996,
+      "durationMs": 10636.221,
+      "durationSeconds": 10.636220999999999
+    },
+    {
+      "name": "initialize SDK clients",
+      "kind": "setup",
+      "startedAt": "2026-12-12T11:22:38.157Z",
+      "status": "PASS",
+      "durationMs": 700.325,
+      "durationSeconds": 0.7003250000000001
+    },
+    {
+      "name": "EIP-712 permit A",
+      "kind": "setup",
+      "startedAt": "2026-12-12T11:22:38.860Z",
+      "status": "PASS",
+      "data": {
+        "signer": "0xBE8BCFBB873497E1E9D51dA7E4d9DC6Eced8ebbf",
+        "contract": "0xD40c93ebDAad21De7284CDCc7A49fb3Ff4482c1f",
+        "api": "permits.grantPermit"
+      },
+      "durationMs": 1971.705,
+      "durationSeconds": 1.9717049999999998
+    },
+    {
+      "name": "EIP-712 permit B",
+      "kind": "setup",
+      "startedAt": "2026-12-12T11:22:40.833Z",
+      "status": "PASS",
+      "data": {
+        "signer": "0x4D49bd47aCE3e6CB8554BBC309f17FAD74Ea8C20",
+        "contract": "0xD40c93ebDAad21De7284CDCc7A49fb3Ff4482c1f",
+        "api": "permits.grantPermit"
+      },
+      "durationMs": 237.888,
+      "durationSeconds": 0.23788800000000002
+    },
+    {
+      "name": "EIP-712 permit outsider",
+      "kind": "setup",
+      "startedAt": "2026-12-12T11:22:41.071Z",
+      "status": "PASS",
+      "data": {
+        "signer": "0x253793A0502367F8130622dCa1330bF233616e05",
+        "contract": "0xD40c93ebDAad21De7284CDCc7A49fb3Ff4482c1f",
+        "api": "permits.grantPermit"
+      },
+      "durationMs": 322.491,
+      "durationSeconds": 0.32249099999999997
+    },
+    {
+      "name": "read A card handles",
+      "kind": "assert",
+      "startedAt": "2026-12-12T11:22:41.396Z",
+      "status": "PASS",
+      "data": [
+        "0x9aecf56ca857f5898fdb7420d2a7e77e992615402eff0000000000aa36a70200",
+        "0xfabe8d69731c8ba567ca95fe7504aa31e8d9ebffd1ff0000000000aa36a70200"
+      ],
+      "durationMs": 451.431,
+      "durationSeconds": 0.45143099999999997
+    },
+    {
+      "name": "Q-S1",
+      "kind": "assert",
+      "startedAt": "2026-12-12T11:22:41.852Z",
+      "status": "PASS",
+      "durationMs": 8062.865,
+      "durationSeconds": 8.062865
+    },
+    {
+      "name": "S1 B reads A[0] card",
+      "kind": "assert",
+      "startedAt": "2026-12-12T11:22:41.854Z",
+      "status": "PASS",
+      "data": {
+        "slot": 0,
+        "card": 10,
+        "color": 2,
+        "rank": 2
+      },
+      "durationMs": 4371.936,
+      "durationSeconds": 4.371936
+    },
+    {
+      "name": "S1 B userDecrypt A[0]",
+      "kind": "user-decrypt",
+      "startedAt": "2026-12-12T11:22:41.856Z",
+      "status": "PASS",
+      "data": {
+        "encryptedValue": "0x9aecf56ca857f5898fdb7420d2a7e77e992615402eff0000000000aa36a70200",
+        "contract": "0xD40c93ebDAad21De7284CDCc7A49fb3Ff4482c1f",
+        "attempts": 1,
+        "waitedSeconds": 4.369,
+        "value": 10
+      },
+      "durationMs": 4369.575,
+      "durationSeconds": 4.369575
+    },
+    {
+      "name": "S1 B reads A[1] card",
+      "kind": "assert",
+      "startedAt": "2026-12-12T11:22:46.228Z",
+      "status": "PASS",
+      "data": {
+        "slot": 1,
+        "card": 13,
+        "color": 3,
+        "rank": 1
+      },
+      "durationMs": 3687.564,
+      "durationSeconds": 3.687564
+    },
+    {
+      "name": "S1 B userDecrypt A[1]",
+      "kind": "user-decrypt",
+      "startedAt": "2026-12-12T11:22:46.229Z",
+      "status": "PASS",
+      "data": {
+        "encryptedValue": "0xfabe8d69731c8ba567ca95fe7504aa31e8d9ebffd1ff0000000000aa36a70200",
+        "contract": "0xD40c93ebDAad21De7284CDCc7A49fb3Ff4482c1f",
+        "attempts": 1,
+        "waitedSeconds": 3.686,
+        "value": 13
+      },
+      "durationMs": 3686.24,
+      "durationSeconds": 3.6862399999999997
+    },
+    {
+      "name": "Q-S2",
+      "kind": "assert",
+      "startedAt": "2026-12-12T11:22:49.918Z",
+      "status": "PASS",
+      "durationMs": 2972.938,
+      "durationSeconds": 2.972938
+    },
+    {
+      "name": "S2 A denied A[0]",
+      "kind": "user-decrypt",
+      "startedAt": "2026-12-12T11:22:49.918Z",
+      "status": "PASS",
+      "data": {
+        "encryptedValue": "0x9aecf56ca857f5898fdb7420d2a7e77e992615402eff0000000000aa36a70200",
+        "contract": "0xD40c93ebDAad21De7284CDCc7A49fb3Ff4482c1f"
+      },
+      "error": {
+        "name": "NotEntitledError",
+        "message": "Account 0xBE8BCFBB873497E1E9D51dA7E4d9DC6Eced8ebbf is not entitled to decrypt encrypted value 0x9aecf56ca857f5898fdb7420d2a7e77e992615402eff0000000000aa36a70200 on contract 0xD40c93ebDAad21De7284CDCc7A49fb3Ff4482c1f. This is not a transient failure — the account needs an on-chain ACL grant before it can decrypt this encrypted value.",
+        "code": "NOT_ENTITLED",
+        "cause": {
+          "name": "AclUserDecryptionError",
+          "message": "User 0xBE8BCFBB873497E1E9D51dA7E4d9DC6Eced8ebbf is not authorized to decrypt handle 0x9aecf56ca857f5898fdb7420d2a7e77e992615402eff0000000000aa36a70200!\nVersion: @fhevm/sdk@0.13.9"
+        }
+      },
+      "durationMs": 709.952,
+      "durationSeconds": 0.709952
+    },
+    {
+      "name": "S2 outsider denied A[0]",
+      "kind": "user-decrypt",
+      "startedAt": "2026-12-12T11:22:50.629Z",
+      "status": "PASS",
+      "data": {
+        "encryptedValue": "0x9aecf56ca857f5898fdb7420d2a7e77e992615402eff0000000000aa36a70200",
+        "contract": "0xD40c93ebDAad21De7284CDCc7A49fb3Ff4482c1f"
+      },
+      "error": {
+        "name": "NotEntitledError",
+        "message": "Account 0x253793A0502367F8130622dCa1330bF233616e05 is not entitled to decrypt encrypted value 0x9aecf56ca857f5898fdb7420d2a7e77e992615402eff0000000000aa36a70200 on contract 0xD40c93ebDAad21De7284CDCc7A49fb3Ff4482c1f. This is not a transient failure — the account needs an on-chain ACL grant before it can decrypt this encrypted value.",
+        "code": "NOT_ENTITLED",
+        "cause": {
+          "name": "AclUserDecryptionError",
+          "message": "User 0x253793A0502367F8130622dCa1330bF233616e05 is not authorized to decrypt handle 0x9aecf56ca857f5898fdb7420d2a7e77e992615402eff0000000000aa36a70200!\nVersion: @fhevm/sdk@0.13.9"
+        }
+      },
+      "durationMs": 812.102,
+      "durationSeconds": 0.812102
+    },
+    {
+      "name": "S2 A denied A[1]",
+      "kind": "user-decrypt",
+      "startedAt": "2026-12-12T11:22:51.443Z",
+      "status": "PASS",
+      "data": {
+        "encryptedValue": "0xfabe8d69731c8ba567ca95fe7504aa31e8d9ebffd1ff0000000000aa36a70200",
+        "contract": "0xD40c93ebDAad21De7284CDCc7A49fb3Ff4482c1f"
+      },
+      "error": {
+        "name": "NotEntitledError",
+        "message": "Account 0xBE8BCFBB873497E1E9D51dA7E4d9DC6Eced8ebbf is not entitled to decrypt encrypted value 0xfabe8d69731c8ba567ca95fe7504aa31e8d9ebffd1ff0000000000aa36a70200 on contract 0xD40c93ebDAad21De7284CDCc7A49fb3Ff4482c1f. This is not a transient failure — the account needs an on-chain ACL grant before it can decrypt this encrypted value.",
+        "code": "NOT_ENTITLED",
+        "cause": {
+          "name": "AclUserDecryptionError",
+          "message": "User 0xBE8BCFBB873497E1E9D51dA7E4d9DC6Eced8ebbf is not authorized to decrypt handle 0xfabe8d69731c8ba567ca95fe7504aa31e8d9ebffd1ff0000000000aa36a70200!\nVersion: @fhevm/sdk@0.13.9"
+        }
+      },
+      "durationMs": 682.199,
+      "durationSeconds": 0.682199
+    },
+    {
+      "name": "S2 outsider denied A[1]",
+      "kind": "user-decrypt",
+      "startedAt": "2026-12-12T11:22:52.127Z",
+      "status": "PASS",
+      "data": {
+        "encryptedValue": "0xfabe8d69731c8ba567ca95fe7504aa31e8d9ebffd1ff0000000000aa36a70200",
+        "contract": "0xD40c93ebDAad21De7284CDCc7A49fb3Ff4482c1f"
+      },
+      "error": {
+        "name": "NotEntitledError",
+        "message": "Account 0x253793A0502367F8130622dCa1330bF233616e05 is not entitled to decrypt encrypted value 0xfabe8d69731c8ba567ca95fe7504aa31e8d9ebffd1ff0000000000aa36a70200 on contract 0xD40c93ebDAad21De7284CDCc7A49fb3Ff4482c1f. This is not a transient failure — the account needs an on-chain ACL grant before it can decrypt this encrypted value.",
+        "code": "NOT_ENTITLED",
+        "cause": {
+          "name": "AclUserDecryptionError",
+          "message": "User 0x253793A0502367F8130622dCa1330bF233616e05 is not authorized to decrypt handle 0xfabe8d69731c8ba567ca95fe7504aa31e8d9ebffd1ff0000000000aa36a70200!\nVersion: @fhevm/sdk@0.13.9"
+        }
+      },
+      "durationMs": 762.146,
+      "durationSeconds": 0.762146
+    },
+    {
+      "name": "Q-S3",
+      "kind": "assert",
+      "startedAt": "2026-12-12T11:22:52.892Z",
+      "status": "PASS",
+      "durationMs": 18357.559,
+      "durationSeconds": 18.357559000000002
+    },
+    {
+      "name": "S3 B hint color",
+      "kind": "tx",
+      "startedAt": "2026-12-12T11:22:52.892Z",
+      "status": "PASS",
+      "txHash": "0xc065c372346637e6925b3114649c8ca73a870c1bc0df84d7fb879761f132e85a",
+      "gasUsed": "814490",
+      "blockNumber": 12321998,
+      "durationMs": 10717.674,
+      "durationSeconds": 10.717674
+    },
+    {
+      "name": "S3 validate hint[0]",
+      "kind": "assert",
+      "startedAt": "2026-12-12T11:23:03.612Z",
+      "status": "PASS",
+      "data": {
+        "slot": 0,
+        "color": 2,
+        "actual": true,
+        "expected": true
+      },
+      "durationMs": 3878.046,
+      "durationSeconds": 3.878046
+    },
+    {
+      "name": "S3 A userDecrypt hint[0]",
+      "kind": "user-decrypt",
+      "startedAt": "2026-12-12T11:23:03.838Z",
+      "status": "PASS",
+      "data": {
+        "encryptedValue": "0x60dcff8703bdd9a01301086c26cdc2baa1eb886ea8ff0000000000aa36a70000",
+        "contract": "0xD40c93ebDAad21De7284CDCc7A49fb3Ff4482c1f",
+        "attempts": 1,
+        "waitedSeconds": 3.649,
+        "value": true
+      },
+      "durationMs": 3648.982,
+      "durationSeconds": 3.648982
+    },
+    {
+      "name": "S3 validate hint[1]",
+      "kind": "assert",
+      "startedAt": "2026-12-12T11:23:07.488Z",
+      "status": "PASS",
+      "data": {
+        "slot": 1,
+        "color": 2,
+        "actual": false,
+        "expected": false
+      },
+      "durationMs": 3755.253,
+      "durationSeconds": 3.755253
+    },
+    {
+      "name": "S3 A userDecrypt hint[1]",
+      "kind": "user-decrypt",
+      "startedAt": "2026-12-12T11:23:07.807Z",
+      "status": "PASS",
+      "data": {
+        "encryptedValue": "0xe63eb90d46e855e929adc5c9c0dc196a6d47edbf30ff0000000000aa36a70000",
+        "contract": "0xD40c93ebDAad21De7284CDCc7A49fb3Ff4482c1f",
+        "attempts": 1,
+        "waitedSeconds": 3.434,
+        "value": false
+      },
+      "durationMs": 3433.805,
+      "durationSeconds": 3.433805
+    },
+    {
+      "name": "Q-S4",
+      "kind": "assert",
+      "startedAt": "2026-12-12T11:23:11.246Z",
+      "status": "PASS",
+      "durationMs": 35872.418,
+      "durationSeconds": 35.872417999999996
+    },
+    {
+      "name": "S4 A play(0)",
+      "kind": "tx",
+      "startedAt": "2026-12-12T11:23:11.247Z",
+      "status": "PASS",
+      "txHash": "0xbbe6c2fb9872b1206b94cf26cdbede9224262bf8e36f5e8ac8601249840f2cb0",
+      "gasUsed": "374423",
+      "blockNumber": 12322000,
+      "durationMs": 14873.864,
+      "durationSeconds": 14.873864
+    },
+    {
+      "name": "S4 verify pending handle",
+      "kind": "assert",
+      "startedAt": "2026-12-12T11:23:26.125Z",
+      "status": "PASS",
+      "durationMs": 230.226,
+      "durationSeconds": 0.230226
+    },
+    {
+      "name": "S4 publicDecrypt",
+      "kind": "public-decrypt",
+      "startedAt": "2026-12-12T11:23:26.359Z",
+      "status": "PASS",
+      "data": {
+        "attempts": 1,
+        "waitedSeconds": 3.678,
+        "clearValues": {
+          "0x9aecf56ca857f5898fdb7420d2a7e77e992615402eff0000000000aa36a70200": 10
+        },
+        "abiEncodedClearValues": "0x000000000000000000000000000000000000000000000000000000000000000a",
+        "decryptionProof": "0x07066d4808ba47b0d33ec518bf766f11cf34981c7edd0b2c6d15de27606800e5b80cba5c0ca3768db632fee3ec2faacb15d8f5fc70552b6cfe7c2c3f135ee1410b1ccb6808a3c1fb273d4c94534b7cd29a38e4599a192c34e3e01e5137565c31353b2fb19e541cefbd3749e25523ecd9be9a9487496ab0521ad88932e21cc1b2bed51cee3018205636fc03b16f93a5ac4af93f4aeffb9fd56a661a070c8ba14bfdfb7f165fdfa93071fce16189ea0da356dae9a3feb3e00271b505af937ee0bffa7d081c8206f23996a0f637bedae0426afe49f2f51a2e88180928b6afd427a58053747525bdbcd5cff0e214c95cc66ad59cb1e8a198c373194b8c3c544e8e4721c3bd101bf47898a64fbf175fd6f40759af4e1a37ff428abff5af5d1b7ec0bb980b05bcbf239c5f5f71f7bbe7cdf943e5b5fc494512479bf7c3a92f8bb84f5812b7dbeb181bf6c844a8dff389db093aade44b69df67c53f3f725dbd90b34aacd24e50082b8c4cb3b599f9f25976fd27845ac854bcb77c8c493a891dd770e800a524d4c8772f1c2a112e11bfb6153230bd5703a0299e926d0507ba55852a371a4dad189425f0605a75171e85ad291b27cf4de22841231f9e7cb0517321a8afdbd5f1fa2702b5961b010700000000000000000000000000000000000000000000000000000000000001"
+      },
+      "durationMs": 3678.557,
+      "durationSeconds": 3.6785569999999996
+    },
+    {
+      "name": "S4 finalizePlay",
+      "kind": "tx",
+      "startedAt": "2026-12-12T11:23:30.040Z",
+      "status": "PASS",
+      "txHash": "0x5b71262400059d412ceb0092718b218f2d3193ad117853c0f9bcc0466c6f6c2e",
+      "gasUsed": "690327",
+      "blockNumber": 12322001,
+      "durationMs": 10729.638,
+      "durationSeconds": 10.729638000000001
+    },
+    {
+      "name": "S4 PlayFinalized and state",
+      "kind": "assert",
+      "startedAt": "2026-12-12T11:23:40.752Z",
+      "status": "PASS",
+      "data": {
+        "owner": "0xBE8BCFBB873497E1E9D51dA7E4d9DC6Eced8ebbf",
+        "slot": "0",
+        "card": "10",
+        "success": false
+      },
+      "durationMs": 703.165,
+      "durationSeconds": 0.7031649999999999
+    },
+    {
+      "name": "S4 duplicate finalize reverts (eth_call)",
+      "kind": "assert",
+      "startedAt": "2026-12-12T11:23:41.459Z",
+      "status": "PASS",
+      "error": {
+        "name": "Error",
+        "message": "execution reverted: \"no pending play\" (action=\"call\", data=\"0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000f6e6f2070656e64696e6720706c61790000000000000000000000000000000000\", reason=\"no pending play\", transaction={ \"data\": \"0x8a3f9fbf0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000a000000000000000000000000000000000000000000000000000000000000006000000000000000000000000000000000000000000000000000000000000001e907066d4808ba47b0d33ec518bf766f11cf34981c7edd0b2c6d15de27606800e5b80cba5c0ca3768db632fee3ec2faacb15d8f5fc70552b6cfe7c2c3f135ee1410b1ccb6808a3c1fb273d4c94534b7cd29a38e4599a192c34e3e01e5137565c31353b2fb19e541cefbd3749e25523ecd9be9a9487496ab0521ad88932e21cc1b2bed51cee3018205636fc03b16f93a5ac4af93f4aeffb9fd56a661a070c8ba14bfdfb7f165fdfa93071fce16189ea0da356dae9a3feb3e00271b505af937ee0bffa7d081c8206f23996a0f637bedae0426afe49f2f51a2e88180928b6afd427a58053747525bdbcd5cff0e214c95cc66ad59cb1e8a198c373194b8c3c544e8e4721c3bd101bf47898a64fbf175fd6f40759af4e1a37ff428abff5af5d1b7ec0bb980b05bcbf239c5f5f71f7bbe7cdf943e5b5fc494512479bf7c3a92f8bb84f5812b7dbeb181bf6c844a8dff389db093aade44b69df67c53f3f725dbd90b34aacd24e50082b8c4cb3b599f9f25976fd27845ac854bcb77c8c493a891dd770e800a524d4c8772f1c2a112e11bfb6153230bd5703a0299e926d0507ba55852a371a4dad189425f0605a75171e85ad291b27cf4de22841231f9e7cb0517321a8afdbd5f1fa2702b5961b0107000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000\", \"to\": \"0xD40c93ebDAad21De7284CDCc7A49fb3Ff4482c1f\" }, invocation=null, revert={ \"args\": [ \"no pending play\" ], \"name\": \"Error\", \"signature\": \"Error(string)\" }, code=CALL_EXCEPTION, version=6.16.0)",
+        "code": "CALL_EXCEPTION",
+        "reason": "no pending play",
+        "shortMessage": "execution reverted: \"no pending play\""
+      },
+      "durationMs": 325.091,
+      "durationSeconds": 0.325091
+    },
+    {
+      "name": "S4 replacement handle",
+      "kind": "assert",
+      "startedAt": "2026-12-12T11:23:41.788Z",
+      "status": "PASS",
+      "data": {
+        "oldHandle": "0x9aecf56ca857f5898fdb7420d2a7e77e992615402eff0000000000aa36a70200",
+        "newHandle": "0xd15f1e1ee97388bf3dacbce141c73c46714c01f189ff0000000000aa36a70200"
+      },
+      "durationMs": 229.018,
+      "durationSeconds": 0.229018
+    },
+    {
+      "name": "S4 replacement card is valid",
+      "kind": "assert",
+      "startedAt": "2026-12-12T11:23:42.021Z",
+      "status": "PASS",
+      "data": {
+        "card": 10,
+        "color": 2,
+        "rank": 2
+      },
+      "durationMs": 4406.005,
+      "durationSeconds": 4.406005
+    },
+    {
+      "name": "S4 B userDecrypt replacement",
+      "kind": "user-decrypt",
+      "startedAt": "2026-12-12T11:23:42.023Z",
+      "status": "PASS",
+      "data": {
+        "encryptedValue": "0xd15f1e1ee97388bf3dacbce141c73c46714c01f189ff0000000000aa36a70200",
+        "contract": "0xD40c93ebDAad21De7284CDCc7A49fb3Ff4482c1f",
+        "attempts": 1,
+        "waitedSeconds": 4.401,
+        "value": 10
+      },
+      "durationMs": 4400.621,
+      "durationSeconds": 4.400621
+    },
+    {
+      "name": "S4 A denied replacement",
+      "kind": "user-decrypt",
+      "startedAt": "2026-12-12T11:23:46.430Z",
+      "status": "PASS",
+      "data": {
+        "encryptedValue": "0xd15f1e1ee97388bf3dacbce141c73c46714c01f189ff0000000000aa36a70200",
+        "contract": "0xD40c93ebDAad21De7284CDCc7A49fb3Ff4482c1f"
+      },
+      "error": {
+        "name": "NotEntitledError",
+        "message": "Account 0xBE8BCFBB873497E1E9D51dA7E4d9DC6Eced8ebbf is not entitled to decrypt encrypted value 0xd15f1e1ee97388bf3dacbce141c73c46714c01f189ff0000000000aa36a70200 on contract 0xD40c93ebDAad21De7284CDCc7A49fb3Ff4482c1f. This is not a transient failure — the account needs an on-chain ACL grant before it can decrypt this encrypted value.",
+        "code": "NOT_ENTITLED",
+        "cause": {
+          "name": "AclUserDecryptionError",
+          "message": "User 0xBE8BCFBB873497E1E9D51dA7E4d9DC6Eced8ebbf is not authorized to decrypt handle 0xd15f1e1ee97388bf3dacbce141c73c46714c01f189ff0000000000aa36a70200!\nVersion: @fhevm/sdk@0.13.9"
+        }
+      },
+      "durationMs": 665.71,
+      "durationSeconds": 0.66571
+    }
+  ],
+  "checks": {
+    "S1": {
+      "status": "PASS",
+      "detail": "All assertions passed"
+    },
+    "S2": {
+      "status": "PASS",
+      "detail": "All assertions passed"
+    },
+    "S3": {
+      "status": "PASS",
+      "detail": "All assertions passed"
+    },
+    "S4": {
+      "status": "PASS",
+      "detail": "All assertions passed"
+    }
+  },
+  "overall": "PASS"
+}

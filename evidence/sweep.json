@@ -1,0 +1,2108 @@
+{
+  "seed": 19275814,
+  "seedHex": "0x1262026",
+  "gamesPerCell": 10000,
+  "totalCells": 72,
+  "totalGames": 720000,
+  "defaults": {
+    "turns": 12,
+    "winScore": 3,
+    "maxTokens": 3,
+    "lives": 3
+  },
+  "methodology": "Each cell resets the same master mulberry32 stream; both players use the named policy. Win requires lives>0 and score>=winScore at the turn limit; zero lives loses immediately. Risk replaces only fallback Discard; highest playable probability, ties slot 0, lives>=2. Score, hints, discards and life loss are invariant across winScore; no early score-based stop.",
+  "cells": [
+    {
+      "rules": {
+        "turns": 12,
+        "winScore": 2,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "standard"
+      },
+      "meanScore": 2.1057,
+      "atLeastWinScorePercent": 76.94,
+      "winPercent": 76.94,
+      "lifeLossPercent": 0,
+      "meanDiscards": 5.607,
+      "meanHints": 4.2873,
+      "scoreDistribution": {
+        "0": 37,
+        "1": 2269,
+        "2": 4541,
+        "3": 2925,
+        "4": 209,
+        "5": 19,
+        "6": 0,
+        "7": 0,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 12,
+        "winScore": 2,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.5
+      },
+      "meanScore": 2.848,
+      "atLeastWinScorePercent": 84.87,
+      "winPercent": 84.87,
+      "lifeLossPercent": 0,
+      "meanDiscards": 4.111,
+      "meanHints": 3.9322,
+      "scoreDistribution": {
+        "0": 37,
+        "1": 1476,
+        "2": 2398,
+        "3": 3142,
+        "4": 2078,
+        "5": 748,
+        "6": 117,
+        "7": 4,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 12,
+        "winScore": 2,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.4
+      },
+      "meanScore": 2.848,
+      "atLeastWinScorePercent": 84.87,
+      "winPercent": 84.87,
+      "lifeLossPercent": 0,
+      "meanDiscards": 4.111,
+      "meanHints": 3.9322,
+      "scoreDistribution": {
+        "0": 37,
+        "1": 1476,
+        "2": 2398,
+        "3": 3142,
+        "4": 2078,
+        "5": 748,
+        "6": 117,
+        "7": 4,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 12,
+        "winScore": 3,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "standard"
+      },
+      "meanScore": 2.1057,
+      "atLeastWinScorePercent": 31.53,
+      "winPercent": 31.53,
+      "lifeLossPercent": 0,
+      "meanDiscards": 5.607,
+      "meanHints": 4.2873,
+      "scoreDistribution": {
+        "0": 37,
+        "1": 2269,
+        "2": 4541,
+        "3": 2925,
+        "4": 209,
+        "5": 19,
+        "6": 0,
+        "7": 0,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 12,
+        "winScore": 3,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.5
+      },
+      "meanScore": 2.848,
+      "atLeastWinScorePercent": 60.89,
+      "winPercent": 60.89,
+      "lifeLossPercent": 0,
+      "meanDiscards": 4.111,
+      "meanHints": 3.9322,
+      "scoreDistribution": {
+        "0": 37,
+        "1": 1476,
+        "2": 2398,
+        "3": 3142,
+        "4": 2078,
+        "5": 748,
+        "6": 117,
+        "7": 4,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 12,
+        "winScore": 3,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.4
+      },
+      "meanScore": 2.848,
+      "atLeastWinScorePercent": 60.89,
+      "winPercent": 60.89,
+      "lifeLossPercent": 0,
+      "meanDiscards": 4.111,
+      "meanHints": 3.9322,
+      "scoreDistribution": {
+        "0": 37,
+        "1": 1476,
+        "2": 2398,
+        "3": 3142,
+        "4": 2078,
+        "5": 748,
+        "6": 117,
+        "7": 4,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 12,
+        "winScore": 4,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "standard"
+      },
+      "meanScore": 2.1057,
+      "atLeastWinScorePercent": 2.28,
+      "winPercent": 2.28,
+      "lifeLossPercent": 0,
+      "meanDiscards": 5.607,
+      "meanHints": 4.2873,
+      "scoreDistribution": {
+        "0": 37,
+        "1": 2269,
+        "2": 4541,
+        "3": 2925,
+        "4": 209,
+        "5": 19,
+        "6": 0,
+        "7": 0,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 12,
+        "winScore": 4,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.5
+      },
+      "meanScore": 2.848,
+      "atLeastWinScorePercent": 29.47,
+      "winPercent": 29.47,
+      "lifeLossPercent": 0,
+      "meanDiscards": 4.111,
+      "meanHints": 3.9322,
+      "scoreDistribution": {
+        "0": 37,
+        "1": 1476,
+        "2": 2398,
+        "3": 3142,
+        "4": 2078,
+        "5": 748,
+        "6": 117,
+        "7": 4,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 12,
+        "winScore": 4,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.4
+      },
+      "meanScore": 2.848,
+      "atLeastWinScorePercent": 29.47,
+      "winPercent": 29.47,
+      "lifeLossPercent": 0,
+      "meanDiscards": 4.111,
+      "meanHints": 3.9322,
+      "scoreDistribution": {
+        "0": 37,
+        "1": 1476,
+        "2": 2398,
+        "3": 3142,
+        "4": 2078,
+        "5": 748,
+        "6": 117,
+        "7": 4,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 12,
+        "winScore": 2,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "standard"
+      },
+      "meanScore": 2.1911,
+      "atLeastWinScorePercent": 76.92,
+      "winPercent": 76.92,
+      "lifeLossPercent": 0,
+      "meanDiscards": 5.3202,
+      "meanHints": 4.4887,
+      "scoreDistribution": {
+        "0": 37,
+        "1": 2271,
+        "2": 4174,
+        "3": 2790,
+        "4": 718,
+        "5": 10,
+        "6": 0,
+        "7": 0,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 12,
+        "winScore": 2,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.5
+      },
+      "meanScore": 2.9049,
+      "atLeastWinScorePercent": 85.34,
+      "winPercent": 85.34,
+      "lifeLossPercent": 0,
+      "meanDiscards": 3.7958,
+      "meanHints": 4.2763,
+      "scoreDistribution": {
+        "0": 37,
+        "1": 1429,
+        "2": 2275,
+        "3": 3023,
+        "4": 2294,
+        "5": 828,
+        "6": 113,
+        "7": 1,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 12,
+        "winScore": 2,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.4
+      },
+      "meanScore": 2.9049,
+      "atLeastWinScorePercent": 85.34,
+      "winPercent": 85.34,
+      "lifeLossPercent": 0,
+      "meanDiscards": 3.7958,
+      "meanHints": 4.2763,
+      "scoreDistribution": {
+        "0": 37,
+        "1": 1429,
+        "2": 2275,
+        "3": 3023,
+        "4": 2294,
+        "5": 828,
+        "6": 113,
+        "7": 1,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 12,
+        "winScore": 3,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "standard"
+      },
+      "meanScore": 2.1911,
+      "atLeastWinScorePercent": 35.18,
+      "winPercent": 35.18,
+      "lifeLossPercent": 0,
+      "meanDiscards": 5.3202,
+      "meanHints": 4.4887,
+      "scoreDistribution": {
+        "0": 37,
+        "1": 2271,
+        "2": 4174,
+        "3": 2790,
+        "4": 718,
+        "5": 10,
+        "6": 0,
+        "7": 0,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 12,
+        "winScore": 3,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.5
+      },
+      "meanScore": 2.9049,
+      "atLeastWinScorePercent": 62.59,
+      "winPercent": 62.59,
+      "lifeLossPercent": 0,
+      "meanDiscards": 3.7958,
+      "meanHints": 4.2763,
+      "scoreDistribution": {
+        "0": 37,
+        "1": 1429,
+        "2": 2275,
+        "3": 3023,
+        "4": 2294,
+        "5": 828,
+        "6": 113,
+        "7": 1,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 12,
+        "winScore": 3,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.4
+      },
+      "meanScore": 2.9049,
+      "atLeastWinScorePercent": 62.59,
+      "winPercent": 62.59,
+      "lifeLossPercent": 0,
+      "meanDiscards": 3.7958,
+      "meanHints": 4.2763,
+      "scoreDistribution": {
+        "0": 37,
+        "1": 1429,
+        "2": 2275,
+        "3": 3023,
+        "4": 2294,
+        "5": 828,
+        "6": 113,
+        "7": 1,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 12,
+        "winScore": 4,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "standard"
+      },
+      "meanScore": 2.1911,
+      "atLeastWinScorePercent": 7.28,
+      "winPercent": 7.28,
+      "lifeLossPercent": 0,
+      "meanDiscards": 5.3202,
+      "meanHints": 4.4887,
+      "scoreDistribution": {
+        "0": 37,
+        "1": 2271,
+        "2": 4174,
+        "3": 2790,
+        "4": 718,
+        "5": 10,
+        "6": 0,
+        "7": 0,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 12,
+        "winScore": 4,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.5
+      },
+      "meanScore": 2.9049,
+      "atLeastWinScorePercent": 32.36,
+      "winPercent": 32.36,
+      "lifeLossPercent": 0,
+      "meanDiscards": 3.7958,
+      "meanHints": 4.2763,
+      "scoreDistribution": {
+        "0": 37,
+        "1": 1429,
+        "2": 2275,
+        "3": 3023,
+        "4": 2294,
+        "5": 828,
+        "6": 113,
+        "7": 1,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 12,
+        "winScore": 4,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.4
+      },
+      "meanScore": 2.9049,
+      "atLeastWinScorePercent": 32.36,
+      "winPercent": 32.36,
+      "lifeLossPercent": 0,
+      "meanDiscards": 3.7958,
+      "meanHints": 4.2763,
+      "scoreDistribution": {
+        "0": 37,
+        "1": 1429,
+        "2": 2275,
+        "3": 3023,
+        "4": 2294,
+        "5": 828,
+        "6": 113,
+        "7": 1,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 14,
+        "winScore": 2,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "standard"
+      },
+      "meanScore": 2.1884,
+      "atLeastWinScorePercent": 78.87,
+      "winPercent": 78.87,
+      "lifeLossPercent": 0,
+      "meanDiscards": 7.2123,
+      "meanHints": 4.5993,
+      "scoreDistribution": {
+        "0": 17,
+        "1": 2096,
+        "2": 4311,
+        "3": 3176,
+        "4": 362,
+        "5": 38,
+        "6": 0,
+        "7": 0,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 14,
+        "winScore": 2,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.5
+      },
+      "meanScore": 2.9718,
+      "atLeastWinScorePercent": 85.4,
+      "winPercent": 85.4,
+      "lifeLossPercent": 0,
+      "meanDiscards": 5.5115,
+      "meanHints": 4.3405,
+      "scoreDistribution": {
+        "0": 17,
+        "1": 1443,
+        "2": 2127,
+        "3": 3042,
+        "4": 2172,
+        "5": 1000,
+        "6": 186,
+        "7": 13,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 14,
+        "winScore": 2,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.4
+      },
+      "meanScore": 2.9718,
+      "atLeastWinScorePercent": 85.4,
+      "winPercent": 85.4,
+      "lifeLossPercent": 0,
+      "meanDiscards": 5.5115,
+      "meanHints": 4.3405,
+      "scoreDistribution": {
+        "0": 17,
+        "1": 1443,
+        "2": 2127,
+        "3": 3042,
+        "4": 2172,
+        "5": 1000,
+        "6": 186,
+        "7": 13,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 14,
+        "winScore": 3,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "standard"
+      },
+      "meanScore": 2.1884,
+      "atLeastWinScorePercent": 35.76,
+      "winPercent": 35.76,
+      "lifeLossPercent": 0,
+      "meanDiscards": 7.2123,
+      "meanHints": 4.5993,
+      "scoreDistribution": {
+        "0": 17,
+        "1": 2096,
+        "2": 4311,
+        "3": 3176,
+        "4": 362,
+        "5": 38,
+        "6": 0,
+        "7": 0,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 14,
+        "winScore": 3,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.5
+      },
+      "meanScore": 2.9718,
+      "atLeastWinScorePercent": 64.13,
+      "winPercent": 64.13,
+      "lifeLossPercent": 0,
+      "meanDiscards": 5.5115,
+      "meanHints": 4.3405,
+      "scoreDistribution": {
+        "0": 17,
+        "1": 1443,
+        "2": 2127,
+        "3": 3042,
+        "4": 2172,
+        "5": 1000,
+        "6": 186,
+        "7": 13,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 14,
+        "winScore": 3,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.4
+      },
+      "meanScore": 2.9718,
+      "atLeastWinScorePercent": 64.13,
+      "winPercent": 64.13,
+      "lifeLossPercent": 0,
+      "meanDiscards": 5.5115,
+      "meanHints": 4.3405,
+      "scoreDistribution": {
+        "0": 17,
+        "1": 1443,
+        "2": 2127,
+        "3": 3042,
+        "4": 2172,
+        "5": 1000,
+        "6": 186,
+        "7": 13,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 14,
+        "winScore": 4,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "standard"
+      },
+      "meanScore": 2.1884,
+      "atLeastWinScorePercent": 4,
+      "winPercent": 4,
+      "lifeLossPercent": 0,
+      "meanDiscards": 7.2123,
+      "meanHints": 4.5993,
+      "scoreDistribution": {
+        "0": 17,
+        "1": 2096,
+        "2": 4311,
+        "3": 3176,
+        "4": 362,
+        "5": 38,
+        "6": 0,
+        "7": 0,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 14,
+        "winScore": 4,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.5
+      },
+      "meanScore": 2.9718,
+      "atLeastWinScorePercent": 33.71,
+      "winPercent": 33.71,
+      "lifeLossPercent": 0,
+      "meanDiscards": 5.5115,
+      "meanHints": 4.3405,
+      "scoreDistribution": {
+        "0": 17,
+        "1": 1443,
+        "2": 2127,
+        "3": 3042,
+        "4": 2172,
+        "5": 1000,
+        "6": 186,
+        "7": 13,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 14,
+        "winScore": 4,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.4
+      },
+      "meanScore": 2.9718,
+      "atLeastWinScorePercent": 33.71,
+      "winPercent": 33.71,
+      "lifeLossPercent": 0,
+      "meanDiscards": 5.5115,
+      "meanHints": 4.3405,
+      "scoreDistribution": {
+        "0": 17,
+        "1": 1443,
+        "2": 2127,
+        "3": 3042,
+        "4": 2172,
+        "5": 1000,
+        "6": 186,
+        "7": 13,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 14,
+        "winScore": 2,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "standard"
+      },
+      "meanScore": 2.275,
+      "atLeastWinScorePercent": 78.66,
+      "winPercent": 78.66,
+      "lifeLossPercent": 0,
+      "meanDiscards": 6.9031,
+      "meanHints": 4.8219,
+      "scoreDistribution": {
+        "0": 17,
+        "1": 2117,
+        "2": 3967,
+        "3": 2951,
+        "4": 898,
+        "5": 46,
+        "6": 4,
+        "7": 0,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 14,
+        "winScore": 2,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.5
+      },
+      "meanScore": 3.0321,
+      "atLeastWinScorePercent": 85.9,
+      "winPercent": 85.9,
+      "lifeLossPercent": 0,
+      "meanDiscards": 5.1713,
+      "meanHints": 4.7041,
+      "scoreDistribution": {
+        "0": 17,
+        "1": 1393,
+        "2": 2069,
+        "3": 2841,
+        "4": 2364,
+        "5": 1095,
+        "6": 211,
+        "7": 10,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 14,
+        "winScore": 2,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.4
+      },
+      "meanScore": 3.0321,
+      "atLeastWinScorePercent": 85.9,
+      "winPercent": 85.9,
+      "lifeLossPercent": 0,
+      "meanDiscards": 5.1713,
+      "meanHints": 4.7041,
+      "scoreDistribution": {
+        "0": 17,
+        "1": 1393,
+        "2": 2069,
+        "3": 2841,
+        "4": 2364,
+        "5": 1095,
+        "6": 211,
+        "7": 10,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 14,
+        "winScore": 3,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "standard"
+      },
+      "meanScore": 2.275,
+      "atLeastWinScorePercent": 38.99,
+      "winPercent": 38.99,
+      "lifeLossPercent": 0,
+      "meanDiscards": 6.9031,
+      "meanHints": 4.8219,
+      "scoreDistribution": {
+        "0": 17,
+        "1": 2117,
+        "2": 3967,
+        "3": 2951,
+        "4": 898,
+        "5": 46,
+        "6": 4,
+        "7": 0,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 14,
+        "winScore": 3,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.5
+      },
+      "meanScore": 3.0321,
+      "atLeastWinScorePercent": 65.21,
+      "winPercent": 65.21,
+      "lifeLossPercent": 0,
+      "meanDiscards": 5.1713,
+      "meanHints": 4.7041,
+      "scoreDistribution": {
+        "0": 17,
+        "1": 1393,
+        "2": 2069,
+        "3": 2841,
+        "4": 2364,
+        "5": 1095,
+        "6": 211,
+        "7": 10,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 14,
+        "winScore": 3,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.4
+      },
+      "meanScore": 3.0321,
+      "atLeastWinScorePercent": 65.21,
+      "winPercent": 65.21,
+      "lifeLossPercent": 0,
+      "meanDiscards": 5.1713,
+      "meanHints": 4.7041,
+      "scoreDistribution": {
+        "0": 17,
+        "1": 1393,
+        "2": 2069,
+        "3": 2841,
+        "4": 2364,
+        "5": 1095,
+        "6": 211,
+        "7": 10,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 14,
+        "winScore": 4,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "standard"
+      },
+      "meanScore": 2.275,
+      "atLeastWinScorePercent": 9.48,
+      "winPercent": 9.48,
+      "lifeLossPercent": 0,
+      "meanDiscards": 6.9031,
+      "meanHints": 4.8219,
+      "scoreDistribution": {
+        "0": 17,
+        "1": 2117,
+        "2": 3967,
+        "3": 2951,
+        "4": 898,
+        "5": 46,
+        "6": 4,
+        "7": 0,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 14,
+        "winScore": 4,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.5
+      },
+      "meanScore": 3.0321,
+      "atLeastWinScorePercent": 36.8,
+      "winPercent": 36.8,
+      "lifeLossPercent": 0,
+      "meanDiscards": 5.1713,
+      "meanHints": 4.7041,
+      "scoreDistribution": {
+        "0": 17,
+        "1": 1393,
+        "2": 2069,
+        "3": 2841,
+        "4": 2364,
+        "5": 1095,
+        "6": 211,
+        "7": 10,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 14,
+        "winScore": 4,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.4
+      },
+      "meanScore": 3.0321,
+      "atLeastWinScorePercent": 36.8,
+      "winPercent": 36.8,
+      "lifeLossPercent": 0,
+      "meanDiscards": 5.1713,
+      "meanHints": 4.7041,
+      "scoreDistribution": {
+        "0": 17,
+        "1": 1393,
+        "2": 2069,
+        "3": 2841,
+        "4": 2364,
+        "5": 1095,
+        "6": 211,
+        "7": 10,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 16,
+        "winScore": 2,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "standard"
+      },
+      "meanScore": 2.2564,
+      "atLeastWinScorePercent": 80.08,
+      "winPercent": 80.08,
+      "lifeLossPercent": 0,
+      "meanDiscards": 8.8519,
+      "meanHints": 4.8917,
+      "scoreDistribution": {
+        "0": 7,
+        "1": 1985,
+        "2": 4074,
+        "3": 3382,
+        "4": 476,
+        "5": 75,
+        "6": 1,
+        "7": 0,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 16,
+        "winScore": 2,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.5
+      },
+      "meanScore": 3.0781,
+      "atLeastWinScorePercent": 85.66,
+      "winPercent": 85.66,
+      "lifeLossPercent": 0,
+      "meanDiscards": 6.9362,
+      "meanHints": 4.7513,
+      "scoreDistribution": {
+        "0": 7,
+        "1": 1427,
+        "2": 1869,
+        "3": 2974,
+        "4": 2246,
+        "5": 1191,
+        "6": 249,
+        "7": 35,
+        "8": 2
+      }
+    },
+    {
+      "rules": {
+        "turns": 16,
+        "winScore": 2,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.4
+      },
+      "meanScore": 3.0781,
+      "atLeastWinScorePercent": 85.66,
+      "winPercent": 85.66,
+      "lifeLossPercent": 0,
+      "meanDiscards": 6.9362,
+      "meanHints": 4.7513,
+      "scoreDistribution": {
+        "0": 7,
+        "1": 1427,
+        "2": 1869,
+        "3": 2974,
+        "4": 2246,
+        "5": 1191,
+        "6": 249,
+        "7": 35,
+        "8": 2
+      }
+    },
+    {
+      "rules": {
+        "turns": 16,
+        "winScore": 3,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "standard"
+      },
+      "meanScore": 2.2564,
+      "atLeastWinScorePercent": 39.34,
+      "winPercent": 39.34,
+      "lifeLossPercent": 0,
+      "meanDiscards": 8.8519,
+      "meanHints": 4.8917,
+      "scoreDistribution": {
+        "0": 7,
+        "1": 1985,
+        "2": 4074,
+        "3": 3382,
+        "4": 476,
+        "5": 75,
+        "6": 1,
+        "7": 0,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 16,
+        "winScore": 3,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.5
+      },
+      "meanScore": 3.0781,
+      "atLeastWinScorePercent": 66.97,
+      "winPercent": 66.97,
+      "lifeLossPercent": 0,
+      "meanDiscards": 6.9362,
+      "meanHints": 4.7513,
+      "scoreDistribution": {
+        "0": 7,
+        "1": 1427,
+        "2": 1869,
+        "3": 2974,
+        "4": 2246,
+        "5": 1191,
+        "6": 249,
+        "7": 35,
+        "8": 2
+      }
+    },
+    {
+      "rules": {
+        "turns": 16,
+        "winScore": 3,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.4
+      },
+      "meanScore": 3.0781,
+      "atLeastWinScorePercent": 66.97,
+      "winPercent": 66.97,
+      "lifeLossPercent": 0,
+      "meanDiscards": 6.9362,
+      "meanHints": 4.7513,
+      "scoreDistribution": {
+        "0": 7,
+        "1": 1427,
+        "2": 1869,
+        "3": 2974,
+        "4": 2246,
+        "5": 1191,
+        "6": 249,
+        "7": 35,
+        "8": 2
+      }
+    },
+    {
+      "rules": {
+        "turns": 16,
+        "winScore": 4,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "standard"
+      },
+      "meanScore": 2.2564,
+      "atLeastWinScorePercent": 5.52,
+      "winPercent": 5.52,
+      "lifeLossPercent": 0,
+      "meanDiscards": 8.8519,
+      "meanHints": 4.8917,
+      "scoreDistribution": {
+        "0": 7,
+        "1": 1985,
+        "2": 4074,
+        "3": 3382,
+        "4": 476,
+        "5": 75,
+        "6": 1,
+        "7": 0,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 16,
+        "winScore": 4,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.5
+      },
+      "meanScore": 3.0781,
+      "atLeastWinScorePercent": 37.23,
+      "winPercent": 37.23,
+      "lifeLossPercent": 0,
+      "meanDiscards": 6.9362,
+      "meanHints": 4.7513,
+      "scoreDistribution": {
+        "0": 7,
+        "1": 1427,
+        "2": 1869,
+        "3": 2974,
+        "4": 2246,
+        "5": 1191,
+        "6": 249,
+        "7": 35,
+        "8": 2
+      }
+    },
+    {
+      "rules": {
+        "turns": 16,
+        "winScore": 4,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.4
+      },
+      "meanScore": 3.0781,
+      "atLeastWinScorePercent": 37.23,
+      "winPercent": 37.23,
+      "lifeLossPercent": 0,
+      "meanDiscards": 6.9362,
+      "meanHints": 4.7513,
+      "scoreDistribution": {
+        "0": 7,
+        "1": 1427,
+        "2": 1869,
+        "3": 2974,
+        "4": 2246,
+        "5": 1191,
+        "6": 249,
+        "7": 35,
+        "8": 2
+      }
+    },
+    {
+      "rules": {
+        "turns": 16,
+        "winScore": 2,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "standard"
+      },
+      "meanScore": 2.347,
+      "atLeastWinScorePercent": 79.61,
+      "winPercent": 79.61,
+      "lifeLossPercent": 0,
+      "meanDiscards": 8.5206,
+      "meanHints": 5.1324,
+      "scoreDistribution": {
+        "0": 7,
+        "1": 2032,
+        "2": 3778,
+        "3": 2997,
+        "4": 1045,
+        "5": 135,
+        "6": 6,
+        "7": 0,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 16,
+        "winScore": 2,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.5
+      },
+      "meanScore": 3.1488,
+      "atLeastWinScorePercent": 86.15,
+      "winPercent": 86.15,
+      "lifeLossPercent": 0,
+      "meanDiscards": 6.5648,
+      "meanHints": 5.1339,
+      "scoreDistribution": {
+        "0": 7,
+        "1": 1378,
+        "2": 1829,
+        "3": 2708,
+        "4": 2443,
+        "5": 1289,
+        "6": 311,
+        "7": 35,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 16,
+        "winScore": 2,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.4
+      },
+      "meanScore": 3.1488,
+      "atLeastWinScorePercent": 86.15,
+      "winPercent": 86.15,
+      "lifeLossPercent": 0,
+      "meanDiscards": 6.5648,
+      "meanHints": 5.1339,
+      "scoreDistribution": {
+        "0": 7,
+        "1": 1378,
+        "2": 1829,
+        "3": 2708,
+        "4": 2443,
+        "5": 1289,
+        "6": 311,
+        "7": 35,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 16,
+        "winScore": 3,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "standard"
+      },
+      "meanScore": 2.347,
+      "atLeastWinScorePercent": 41.83,
+      "winPercent": 41.83,
+      "lifeLossPercent": 0,
+      "meanDiscards": 8.5206,
+      "meanHints": 5.1324,
+      "scoreDistribution": {
+        "0": 7,
+        "1": 2032,
+        "2": 3778,
+        "3": 2997,
+        "4": 1045,
+        "5": 135,
+        "6": 6,
+        "7": 0,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 16,
+        "winScore": 3,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.5
+      },
+      "meanScore": 3.1488,
+      "atLeastWinScorePercent": 67.86,
+      "winPercent": 67.86,
+      "lifeLossPercent": 0,
+      "meanDiscards": 6.5648,
+      "meanHints": 5.1339,
+      "scoreDistribution": {
+        "0": 7,
+        "1": 1378,
+        "2": 1829,
+        "3": 2708,
+        "4": 2443,
+        "5": 1289,
+        "6": 311,
+        "7": 35,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 16,
+        "winScore": 3,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.4
+      },
+      "meanScore": 3.1488,
+      "atLeastWinScorePercent": 67.86,
+      "winPercent": 67.86,
+      "lifeLossPercent": 0,
+      "meanDiscards": 6.5648,
+      "meanHints": 5.1339,
+      "scoreDistribution": {
+        "0": 7,
+        "1": 1378,
+        "2": 1829,
+        "3": 2708,
+        "4": 2443,
+        "5": 1289,
+        "6": 311,
+        "7": 35,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 16,
+        "winScore": 4,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "standard"
+      },
+      "meanScore": 2.347,
+      "atLeastWinScorePercent": 11.86,
+      "winPercent": 11.86,
+      "lifeLossPercent": 0,
+      "meanDiscards": 8.5206,
+      "meanHints": 5.1324,
+      "scoreDistribution": {
+        "0": 7,
+        "1": 2032,
+        "2": 3778,
+        "3": 2997,
+        "4": 1045,
+        "5": 135,
+        "6": 6,
+        "7": 0,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 16,
+        "winScore": 4,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.5
+      },
+      "meanScore": 3.1488,
+      "atLeastWinScorePercent": 40.78,
+      "winPercent": 40.78,
+      "lifeLossPercent": 0,
+      "meanDiscards": 6.5648,
+      "meanHints": 5.1339,
+      "scoreDistribution": {
+        "0": 7,
+        "1": 1378,
+        "2": 1829,
+        "3": 2708,
+        "4": 2443,
+        "5": 1289,
+        "6": 311,
+        "7": 35,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 16,
+        "winScore": 4,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.4
+      },
+      "meanScore": 3.1488,
+      "atLeastWinScorePercent": 40.78,
+      "winPercent": 40.78,
+      "lifeLossPercent": 0,
+      "meanDiscards": 6.5648,
+      "meanHints": 5.1339,
+      "scoreDistribution": {
+        "0": 7,
+        "1": 1378,
+        "2": 1829,
+        "3": 2708,
+        "4": 2443,
+        "5": 1289,
+        "6": 311,
+        "7": 35,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 18,
+        "winScore": 2,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "standard"
+      },
+      "meanScore": 2.308,
+      "atLeastWinScorePercent": 80.6,
+      "winPercent": 80.6,
+      "lifeLossPercent": 0,
+      "meanDiscards": 10.5397,
+      "meanHints": 5.1523,
+      "scoreDistribution": {
+        "0": 5,
+        "1": 1935,
+        "2": 3851,
+        "3": 3519,
+        "4": 570,
+        "5": 115,
+        "6": 4,
+        "7": 1,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 18,
+        "winScore": 2,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.5
+      },
+      "meanScore": 3.1746,
+      "atLeastWinScorePercent": 85.77,
+      "winPercent": 85.77,
+      "lifeLossPercent": 0,
+      "meanDiscards": 8.3827,
+      "meanHints": 5.1571,
+      "scoreDistribution": {
+        "0": 5,
+        "1": 1418,
+        "2": 1688,
+        "3": 2875,
+        "4": 2228,
+        "5": 1367,
+        "6": 356,
+        "7": 60,
+        "8": 3
+      }
+    },
+    {
+      "rules": {
+        "turns": 18,
+        "winScore": 2,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.4
+      },
+      "meanScore": 3.1746,
+      "atLeastWinScorePercent": 85.77,
+      "winPercent": 85.77,
+      "lifeLossPercent": 0,
+      "meanDiscards": 8.3827,
+      "meanHints": 5.1571,
+      "scoreDistribution": {
+        "0": 5,
+        "1": 1418,
+        "2": 1688,
+        "3": 2875,
+        "4": 2228,
+        "5": 1367,
+        "6": 356,
+        "7": 60,
+        "8": 3
+      }
+    },
+    {
+      "rules": {
+        "turns": 18,
+        "winScore": 3,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "standard"
+      },
+      "meanScore": 2.308,
+      "atLeastWinScorePercent": 42.09,
+      "winPercent": 42.09,
+      "lifeLossPercent": 0,
+      "meanDiscards": 10.5397,
+      "meanHints": 5.1523,
+      "scoreDistribution": {
+        "0": 5,
+        "1": 1935,
+        "2": 3851,
+        "3": 3519,
+        "4": 570,
+        "5": 115,
+        "6": 4,
+        "7": 1,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 18,
+        "winScore": 3,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.5
+      },
+      "meanScore": 3.1746,
+      "atLeastWinScorePercent": 68.89,
+      "winPercent": 68.89,
+      "lifeLossPercent": 0,
+      "meanDiscards": 8.3827,
+      "meanHints": 5.1571,
+      "scoreDistribution": {
+        "0": 5,
+        "1": 1418,
+        "2": 1688,
+        "3": 2875,
+        "4": 2228,
+        "5": 1367,
+        "6": 356,
+        "7": 60,
+        "8": 3
+      }
+    },
+    {
+      "rules": {
+        "turns": 18,
+        "winScore": 3,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.4
+      },
+      "meanScore": 3.1746,
+      "atLeastWinScorePercent": 68.89,
+      "winPercent": 68.89,
+      "lifeLossPercent": 0,
+      "meanDiscards": 8.3827,
+      "meanHints": 5.1571,
+      "scoreDistribution": {
+        "0": 5,
+        "1": 1418,
+        "2": 1688,
+        "3": 2875,
+        "4": 2228,
+        "5": 1367,
+        "6": 356,
+        "7": 60,
+        "8": 3
+      }
+    },
+    {
+      "rules": {
+        "turns": 18,
+        "winScore": 4,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "standard"
+      },
+      "meanScore": 2.308,
+      "atLeastWinScorePercent": 6.9,
+      "winPercent": 6.9,
+      "lifeLossPercent": 0,
+      "meanDiscards": 10.5397,
+      "meanHints": 5.1523,
+      "scoreDistribution": {
+        "0": 5,
+        "1": 1935,
+        "2": 3851,
+        "3": 3519,
+        "4": 570,
+        "5": 115,
+        "6": 4,
+        "7": 1,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 18,
+        "winScore": 4,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.5
+      },
+      "meanScore": 3.1746,
+      "atLeastWinScorePercent": 40.14,
+      "winPercent": 40.14,
+      "lifeLossPercent": 0,
+      "meanDiscards": 8.3827,
+      "meanHints": 5.1571,
+      "scoreDistribution": {
+        "0": 5,
+        "1": 1418,
+        "2": 1688,
+        "3": 2875,
+        "4": 2228,
+        "5": 1367,
+        "6": 356,
+        "7": 60,
+        "8": 3
+      }
+    },
+    {
+      "rules": {
+        "turns": 18,
+        "winScore": 4,
+        "maxTokens": 3,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.4
+      },
+      "meanScore": 3.1746,
+      "atLeastWinScorePercent": 40.14,
+      "winPercent": 40.14,
+      "lifeLossPercent": 0,
+      "meanDiscards": 8.3827,
+      "meanHints": 5.1571,
+      "scoreDistribution": {
+        "0": 5,
+        "1": 1418,
+        "2": 1688,
+        "3": 2875,
+        "4": 2228,
+        "5": 1367,
+        "6": 356,
+        "7": 60,
+        "8": 3
+      }
+    },
+    {
+      "rules": {
+        "turns": 18,
+        "winScore": 2,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "standard"
+      },
+      "meanScore": 2.4042,
+      "atLeastWinScorePercent": 80.17,
+      "winPercent": 80.17,
+      "lifeLossPercent": 0,
+      "meanDiscards": 10.1836,
+      "meanHints": 5.4122,
+      "scoreDistribution": {
+        "0": 5,
+        "1": 1978,
+        "2": 3604,
+        "3": 3060,
+        "4": 1107,
+        "5": 228,
+        "6": 18,
+        "7": 0,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 18,
+        "winScore": 2,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.5
+      },
+      "meanScore": 3.2508,
+      "atLeastWinScorePercent": 86.29,
+      "winPercent": 86.29,
+      "lifeLossPercent": 0,
+      "meanDiscards": 7.9828,
+      "meanHints": 5.5666,
+      "scoreDistribution": {
+        "0": 5,
+        "1": 1366,
+        "2": 1652,
+        "3": 2596,
+        "4": 2417,
+        "5": 1458,
+        "6": 450,
+        "7": 56,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 18,
+        "winScore": 2,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.4
+      },
+      "meanScore": 3.2508,
+      "atLeastWinScorePercent": 86.29,
+      "winPercent": 86.29,
+      "lifeLossPercent": 0,
+      "meanDiscards": 7.9828,
+      "meanHints": 5.5666,
+      "scoreDistribution": {
+        "0": 5,
+        "1": 1366,
+        "2": 1652,
+        "3": 2596,
+        "4": 2417,
+        "5": 1458,
+        "6": 450,
+        "7": 56,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 18,
+        "winScore": 3,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "standard"
+      },
+      "meanScore": 2.4042,
+      "atLeastWinScorePercent": 44.13,
+      "winPercent": 44.13,
+      "lifeLossPercent": 0,
+      "meanDiscards": 10.1836,
+      "meanHints": 5.4122,
+      "scoreDistribution": {
+        "0": 5,
+        "1": 1978,
+        "2": 3604,
+        "3": 3060,
+        "4": 1107,
+        "5": 228,
+        "6": 18,
+        "7": 0,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 18,
+        "winScore": 3,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.5
+      },
+      "meanScore": 3.2508,
+      "atLeastWinScorePercent": 69.77,
+      "winPercent": 69.77,
+      "lifeLossPercent": 0,
+      "meanDiscards": 7.9828,
+      "meanHints": 5.5666,
+      "scoreDistribution": {
+        "0": 5,
+        "1": 1366,
+        "2": 1652,
+        "3": 2596,
+        "4": 2417,
+        "5": 1458,
+        "6": 450,
+        "7": 56,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 18,
+        "winScore": 3,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.4
+      },
+      "meanScore": 3.2508,
+      "atLeastWinScorePercent": 69.77,
+      "winPercent": 69.77,
+      "lifeLossPercent": 0,
+      "meanDiscards": 7.9828,
+      "meanHints": 5.5666,
+      "scoreDistribution": {
+        "0": 5,
+        "1": 1366,
+        "2": 1652,
+        "3": 2596,
+        "4": 2417,
+        "5": 1458,
+        "6": 450,
+        "7": 56,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 18,
+        "winScore": 4,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "standard"
+      },
+      "meanScore": 2.4042,
+      "atLeastWinScorePercent": 13.53,
+      "winPercent": 13.53,
+      "lifeLossPercent": 0,
+      "meanDiscards": 10.1836,
+      "meanHints": 5.4122,
+      "scoreDistribution": {
+        "0": 5,
+        "1": 1978,
+        "2": 3604,
+        "3": 3060,
+        "4": 1107,
+        "5": 228,
+        "6": 18,
+        "7": 0,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 18,
+        "winScore": 4,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.5
+      },
+      "meanScore": 3.2508,
+      "atLeastWinScorePercent": 43.81,
+      "winPercent": 43.81,
+      "lifeLossPercent": 0,
+      "meanDiscards": 7.9828,
+      "meanHints": 5.5666,
+      "scoreDistribution": {
+        "0": 5,
+        "1": 1366,
+        "2": 1652,
+        "3": 2596,
+        "4": 2417,
+        "5": 1458,
+        "6": 450,
+        "7": 56,
+        "8": 0
+      }
+    },
+    {
+      "rules": {
+        "turns": 18,
+        "winScore": 4,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "policy": {
+        "type": "risk",
+        "riskThreshold": 0.4
+      },
+      "meanScore": 3.2508,
+      "atLeastWinScorePercent": 43.81,
+      "winPercent": 43.81,
+      "lifeLossPercent": 0,
+      "meanDiscards": 7.9828,
+      "meanHints": 5.5666,
+      "scoreDistribution": {
+        "0": 5,
+        "1": 1366,
+        "2": 1652,
+        "3": 2596,
+        "4": 2417,
+        "5": 1458,
+        "6": 450,
+        "7": 56,
+        "8": 0
+      }
+    }
+  ],
+  "recommendations": [
+    {
+      "rules": {
+        "turns": 12,
+        "winScore": 3,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "standardWinPercent": 35.18,
+      "risk05WinPercent": 62.59,
+      "risk04WinPercent": 62.59,
+      "thresholdsMeetingTarget": [0.5, 0.4],
+      "meetsTarget": true
+    },
+    {
+      "rules": {
+        "turns": 14,
+        "winScore": 3,
+        "maxTokens": 4,
+        "lives": 3
+      },
+      "standardWinPercent": 38.99,
+      "risk05WinPercent": 65.21,
+      "risk04WinPercent": 65.21,
+      "thresholdsMeetingTarget": [0.5, 0.4],
+      "meetsTarget": true
+    }
+  ]
+}

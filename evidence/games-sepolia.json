@@ -1,0 +1,314 @@
+{
+  "network": "sepolia",
+  "contract": "0xF3dB2969403e10aB9Fd1A56A152F7EA1769D2913",
+  "rules": {
+    "turns": 14,
+    "winScore": 3,
+    "maxTokens": 4
+  },
+  "note": "Five complete 14-turn games played by two Wick bot wallets (the same bot code that plays with humans), verified by scripts/sepolia/score.cjs which recomputes score, lives, tokens and fireworks from PUBLIC events and compares with contract state. Games 10 and 11 were started by the self-play script and finished by two Wick daemons after the script stopped at turn 9; games 12-14 were created by script and played by the Wick daemons. Bots, not humans.",
+  "games": [
+    {
+      "gameId": "10",
+      "status": "Ended",
+      "outcome": "Lose",
+      "score": 2,
+      "lives": 1,
+      "turns": 14,
+      "events": 25,
+      "verdict": "PASS"
+    },
+    {
+      "gameId": "11",
+      "status": "Ended",
+      "outcome": "Win",
+      "score": 4,
+      "lives": 2,
+      "turns": 14,
+      "events": 25,
+      "verdict": "PASS"
+    },
+    {
+      "gameId": "12",
+      "status": "Ended",
+      "outcome": "Lose",
+      "score": 2,
+      "lives": 1,
+      "turns": 14,
+      "events": 29,
+      "verdict": "PASS"
+    },
+    {
+      "gameId": "13",
+      "status": "Ended",
+      "outcome": "Win",
+      "score": 3,
+      "lives": 2,
+      "turns": 14,
+      "events": 25,
+      "verdict": "PASS"
+    },
+    {
+      "gameId": "14",
+      "status": "Ended",
+      "outcome": "Win",
+      "score": 4,
+      "lives": 1,
+      "turns": 14,
+      "events": 25,
+      "verdict": "PASS"
+    }
+  ],
+  "summary": {
+    "games": 5,
+    "ended": 5,
+    "wins": 3,
+    "losses": 2,
+    "meanScore": 3.0,
+    "allVerified": true
+  },
+  "details": [
+    {
+      "gameId": "10",
+      "contract": "0xF3dB2969403e10aB9Fd1A56A152F7EA1769D2913",
+      "rules": {
+        "turns": 14,
+        "winScore": 3,
+        "maxTokens": 4
+      },
+      "events": 25,
+      "status": "Ended",
+      "outcome": "Lose",
+      "recomputed": {
+        "score": 2,
+        "lives": 1,
+        "tokens": 2,
+        "turn": 14,
+        "fireworks": [
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "chain": {
+        "status": 4,
+        "outcome": 2,
+        "turn": 14,
+        "lives": 1,
+        "tokens": 2,
+        "score": 2,
+        "fireworks": [
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "endedEvent": {
+        "outcome": 2,
+        "score": 2,
+        "lives": 1
+      },
+      "aborted": false,
+      "problems": [],
+      "verdict": "PASS"
+    },
+    {
+      "gameId": "11",
+      "contract": "0xF3dB2969403e10aB9Fd1A56A152F7EA1769D2913",
+      "rules": {
+        "turns": 14,
+        "winScore": 3,
+        "maxTokens": 4
+      },
+      "events": 25,
+      "status": "Ended",
+      "outcome": "Win",
+      "recomputed": {
+        "score": 4,
+        "lives": 2,
+        "tokens": 1,
+        "turn": 14,
+        "fireworks": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "chain": {
+        "status": 4,
+        "outcome": 1,
+        "turn": 14,
+        "lives": 2,
+        "tokens": 1,
+        "score": 4,
+        "fireworks": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "endedEvent": {
+        "outcome": 1,
+        "score": 4,
+        "lives": 2
+      },
+      "aborted": false,
+      "problems": [],
+      "verdict": "PASS"
+    },
+    {
+      "gameId": "12",
+      "contract": "0xF3dB2969403e10aB9Fd1A56A152F7EA1769D2913",
+      "rules": {
+        "turns": 14,
+        "winScore": 3,
+        "maxTokens": 4
+      },
+      "events": 29,
+      "status": "Ended",
+      "outcome": "Lose",
+      "recomputed": {
+        "score": 2,
+        "lives": 1,
+        "tokens": 4,
+        "turn": 14,
+        "fireworks": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      "chain": {
+        "status": 4,
+        "outcome": 2,
+        "turn": 14,
+        "lives": 1,
+        "tokens": 4,
+        "score": 2,
+        "fireworks": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      "endedEvent": {
+        "outcome": 2,
+        "score": 2,
+        "lives": 1
+      },
+      "aborted": false,
+      "problems": [],
+      "verdict": "PASS"
+    },
+    {
+      "gameId": "13",
+      "contract": "0xF3dB2969403e10aB9Fd1A56A152F7EA1769D2913",
+      "rules": {
+        "turns": 14,
+        "winScore": 3,
+        "maxTokens": 4
+      },
+      "events": 25,
+      "status": "Ended",
+      "outcome": "Win",
+      "recomputed": {
+        "score": 3,
+        "lives": 2,
+        "tokens": 2,
+        "turn": 14,
+        "fireworks": [
+          2,
+          1,
+          0,
+          0
+        ]
+      },
+      "chain": {
+        "status": 4,
+        "outcome": 1,
+        "turn": 14,
+        "lives": 2,
+        "tokens": 2,
+        "score": 3,
+        "fireworks": [
+          2,
+          1,
+          0,
+          0
+        ]
+      },
+      "endedEvent": {
+        "outcome": 1,
+        "score": 3,
+        "lives": 2
+      },
+      "aborted": false,
+      "problems": [],
+      "verdict": "PASS"
+    },
+    {
+      "gameId": "14",
+      "contract": "0xF3dB2969403e10aB9Fd1A56A152F7EA1769D2913",
+      "rules": {
+        "turns": 14,
+        "winScore": 3,
+        "maxTokens": 4
+      },
+      "events": 25,
+      "status": "Ended",
+      "outcome": "Win",
+      "recomputed": {
+        "score": 4,
+        "lives": 1,
+        "tokens": 0,
+        "turn": 14,
+        "fireworks": [
+          0,
+          1,
+          2,
+          1
+        ]
+      },
+      "chain": {
+        "status": 4,
+        "outcome": 1,
+        "turn": 14,
+        "lives": 1,
+        "tokens": 0,
+        "score": 4,
+        "fireworks": [
+          0,
+          1,
+          2,
+          1
+        ]
+      },
+      "endedEvent": {
+        "outcome": 1,
+        "score": 4,
+        "lives": 1
+      },
+      "aborted": false,
+      "problems": [],
+      "verdict": "PASS"
+    }
+  ],
+  "uiGame": {
+    "gameId": "15",
+    "how": "played end to end through the real web UI in a headless browser (test wallet injected as window.ethereum) against the Wick bot; deterministic clicking policy (alternating a rank-1 hint and a discard); evidence/e2e-browser-full-game.json",
+    "status": "Ended",
+    "outcome": "Win",
+    "score": 4,
+    "lives": 3,
+    "turns": 14,
+    "wallClockSeconds": 929,
+    "verdict": "PASS (node scripts/sepolia/score.cjs 15)",
+    "browserErrors": []
+  }
+}

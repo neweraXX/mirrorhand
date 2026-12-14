@@ -1,0 +1,34 @@
+{
+  "source": "docs-ui/UI-DESIGN-KNOWLEDGE-BASE.md section 8",
+  "score": 19,
+  "maximum": 20,
+  "unverified": [1],
+  "assessment": "Self-review of local mock/offline build, not acceptance of real-chain behavior or human usability.",
+  "items": [
+    { "id": 1, "status": "unverified", "evidence": "The promise and lesson are visible. No first-time human player has evaluated understanding." },
+    { "id": 2, "status": "yes", "evidence": "shots/final/home-1440.png and home-390.png: promise and primary lesson entry precede setup." },
+    { "id": 3, "status": "yes", "evidence": "active and pending captures: current turn/state is the page title; a jump link reaches the action." },
+    { "id": 4, "status": "yes", "evidence": "Replay/Judge shows public events, contract and transaction links, trust boundaries and missing timestamps." },
+    { "id": 5, "status": "yes", "evidence": "browser.cjs and interactions.cjs complete hint, declare, resolve, timeout, restart and lesson actions." },
+    { "id": 6, "status": "yes", "evidence": "Hand areas group physical cards; sidebar groups visibility and event records; no KPI card grid." },
+    { "id": 7, "status": "yes", "evidence": "Firework stacks show rank steps, progress numbers, suit shapes and letters; Replay uses ordered public events." },
+    { "id": 8, "status": "yes", "evidence": "System font, 16px body, 14px secondary labels, distinct state/section hierarchy in inspected captures." },
+    { "id": 9, "status": "yes", "evidence": "Inspected desktop/mobile captures: consistent aligned groups and spacing scale." },
+    { "id": 10, "status": "yes", "evidence": "Ink action color is separate from four data colors. Outcomes, errors, hidden and visible cards have text labels." },
+    { "id": 11, "status": "yes", "evidence": "contrast.json: 52 measured pairs pass text >=4.5:1 and essential component boundaries >=3:1." },
+    { "id": 12, "status": "yes", "evidence": "Shadows lift cards; control/card corners distinguish their roles. Sidebar uses separators." },
+    { "id": 13, "status": "yes", "evidence": "Geometric suit marks are consistent, paired with letters and names; paired diamonds communicate the two hands." },
+    { "id": 14, "status": "yes", "evidence": "Inspected state copy describes next steps; technical trust details are in Judge/visibility sections." },
+    { "id": 15, "status": "yes", "evidence": "Mock, Practice and illustrative cards are labeled. Rule values come from engine. Unavailable timings are disclosed." },
+    { "id": 16, "status": "yes", "evidence": "390px captures and browser assertions preserve partner/fireworks/own/sidebar/actions order, without horizontal overflow." },
+    { "id": 17, "status": "yes", "evidence": "browser.cjs uses Tab and Enter through tutorial, Practice declare and resolve, and verifies visible focus. No overlays." },
+    { "id": 18, "status": "yes", "evidence": "Tested decrypting, missing-game error and recovery, wallet rejection retaining input, successful outcomes and timeout." },
+    { "id": 19, "status": "yes", "evidence": "Reveal/rank/life animations reflect state changes. Browser checks reduced-motion removes card animation." },
+    { "id": 20, "status": "yes", "evidence": "Tested 320/389/390/760/761/1100/1440 CSS widths, full wallet/contract addresses, dense logs and actual Chrome 200% zoom (zoom.json)." }
+  ],
+  "still_unverified": [
+    "First-time human understanding, preferred visual version and completing the lesson within 60 seconds.",
+    "W1 with real Sepolia wallets, account/network changes, real permission refusals, real tx/decrypt latency and chain reorgs.",
+    "Screen readers, OS/browser combinations outside Docker Chromium, and real mobile virtual keyboards."
+  ]
+}

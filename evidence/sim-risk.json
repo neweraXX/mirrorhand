@@ -1,0 +1,43 @@
+{
+  "games": 10000,
+  "seed": 19275814,
+  "seedHex": "0x1262026",
+  "rng": "mulberry32; master stream seeds each game",
+  "rules": {
+    "turns": 14,
+    "winScore": 3,
+    "maxTokens": 4,
+    "lives": 3
+  },
+  "policy": {
+    "type": "risk",
+    "riskThreshold": 0.5
+  },
+  "meanScore": 3.0321,
+  "atLeastThreePercent": 65.21,
+  "atLeastWinScorePercent": 65.21,
+  "winPercent": 65.21,
+  "scoreDistribution": {
+    "0": 17,
+    "1": 1393,
+    "2": 2069,
+    "3": 2841,
+    "4": 2364,
+    "5": 1095,
+    "6": 211,
+    "7": 10,
+    "8": 0
+  },
+  "lifeLossPercent": 0,
+  "meanDiscards": 5.1713,
+  "meanHints": 4.7041,
+  "policyTies": "most newly certain playable slots, then unplayable slots, then color 0..3 / rank 1..2; slot 0",
+  "baselineUnverified": {
+    "meanScore": 2.75,
+    "atLeastThreePercent": 65.65
+  },
+  "baselineDifference": {
+    "meanScore": 0.2820999999999998,
+    "percentagePoints": -0.44000000000001194
+  }
+}

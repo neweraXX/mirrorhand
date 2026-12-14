@@ -1,0 +1,124 @@
+{
+  "measurements": {
+    "start": {
+      "transactionHash": "0x7149c3eb7d4033a9416feee14d8447ce65faa7bbbfecbab259034a80785108fd",
+      "globalHCU": 92000,
+      "maxHCUDepth": 23000,
+      "HCUDepthByHandle": {
+        "0x6fe2c52c82b4add7a0c11cc183353649ca919f4c3dff0000000000007a690200": 23000,
+        "0xa29fe2cc76db53fd88d24fe16c95db2dbf4687ce68ff0000000000007a690200": 23000,
+        "0xd16a4a28a8642df11eda9bd1bdaa6be4c1ac8ae8adff0000000000007a690200": 23000,
+        "0x7a78360145eafe6485e4f562c72d214b17babc30d8ff0000000000007a690200": 23000
+      },
+      "gasUsed": "401386"
+    },
+    "hint.color": {
+      "transactionHash": "0xff3f9e359b3dfbeaf2a8f9d35574cc21c5c6c8904304fe95d4847e20a1208906",
+      "globalHCU": 174000,
+      "maxHCUDepth": 87000,
+      "HCUDepthByHandle": {
+        "0x059a9942523ebc963019fd427e78d7b6f9e6b0e648ff0000000000007a690200": 32000,
+        "0x992df98324f9663f76a8709a07474a20259ca884dbff0000000000007a690000": 87000,
+        "0xffec6608b341039f87e829d9edc7db16648e498d34ff0000000000007a690200": 32000,
+        "0xbd349e401c07960a7ba08383ec8064fb65330299f7ff0000000000007a690000": 87000
+      },
+      "gasUsed": "206569"
+    },
+    "hint.rank": {
+      "transactionHash": "0x2e6d69781b5cdae5332d038125301e38cf988d9b8228f29dcfc8640dfde71dd6",
+      "globalHCU": 172000,
+      "maxHCUDepth": 86000,
+      "HCUDepthByHandle": {
+        "0x311cc4b23335824b2af269daf3e60f2a287d2d466fff0000000000007a690200": 31000,
+        "0x836aba70891b9b6458d49643cb6c0f3bdc6e845a07ff0000000000007a690000": 86000,
+        "0xe387e25a2a263d121d4453fdea2bcfd7dccb49e89bff0000000000007a690200": 31000,
+        "0xda25d547946a3a0ec98617b9df7d444e15f54c6e60ff0000000000007a690000": 86000
+      },
+      "gasUsed": "206787"
+    },
+    "play": {
+      "transactionHash": "0x22dccc2999ed46edb6d48f45c20bc5f62be0d089b3a14b453cb282eb269405f5",
+      "globalHCU": 0,
+      "maxHCUDepth": 0,
+      "HCUDepthByHandle": {},
+      "gasUsed": "110600"
+    },
+    "finalizePlay": {
+      "transactionHash": "0x2b1b51abc63b6bed29c9ba7fc48e195a938f9528435d8c7823d52d934526b57c",
+      "globalHCU": 23000,
+      "maxHCUDepth": 23000,
+      "HCUDepthByHandle": {
+        "0x7a73d91343346a1bac187e352001e0b928664f4d02ff0000000000007a690200": 23000
+      },
+      "gasUsed": "183245"
+    }
+  },
+  "randomSamples": [
+    {
+      "round": 0,
+      "transaction": "0x51919ef159c97405e993748389d3356f307fff95a39d311087810cb31a6fcb56",
+      "values": [
+        "14",
+        "6",
+        "2",
+        "7"
+      ],
+      "seeds": [
+        "0x0eb2c8c6aa6fa75fce0ec27c16e452c0",
+        "0x1704fa639fe6770b9819c4e6d95258f6",
+        "0x73df5f6eb84923463e841f359310a464",
+        "0xac6afa76e9e2ac0feb88a6d0fff2295c"
+      ],
+      "handles": [
+        "0x94ea02b6c2a32e9ad1ddf3e8ba1dc9c667bdf18352ff0000000000007a690200",
+        "0xdfe8814873c7e5cc40c302fa07c4553612db4346e9ff0000000000007a690200",
+        "0x18944d87fdf468ece574237300baf8f10c37fd9ad6ff0000000000007a690200",
+        "0x67458353367baa8de7a4feb4b31895573f8fff60beff0000000000007a690200"
+      ]
+    },
+    {
+      "round": 1,
+      "transaction": "0xe2c0063f9294014bae7615d5facb74715b4364165fd80f4da6ca426fc7f82acc",
+      "values": [
+        "5",
+        "7",
+        "4",
+        "7"
+      ],
+      "seeds": [
+        "0xa3d092f21077c17212968cfcba3ee36a",
+        "0xf1e0aafcad868cec32ec1ca26e539b01",
+        "0xd2a6cac93d9c8e87d83b9aecd8c0350e",
+        "0x9c66dfd19817235d7151b9058623d368"
+      ],
+      "handles": [
+        "0x7cf341f697365b4aaa8afa7fbb6dbc844d7c37fefbff0000000000007a690200",
+        "0x26937d5dded98dfe7c28b5d8fddf7becb8a03d98f3ff0000000000007a690200",
+        "0x719d4be5076370a5edcfa5ed9c347c9518f5a2ec70ff0000000000007a690200",
+        "0x890b574e5b14fbb1d96ad50d8edd4816b9c6771faeff0000000000007a690200"
+      ]
+    },
+    {
+      "round": 2,
+      "transaction": "0x2cd5092c6dbd58ddef8990747bb97803d815f8a403f30f65b43ae30b62cd44f0",
+      "values": [
+        "14",
+        "3",
+        "4",
+        "3"
+      ],
+      "seeds": [
+        "0x2f6ae028cef247faf643f28cde2ce668",
+        "0x5356e8b79dde89dfd8d9a7095d4000b1",
+        "0x8e4e4740aa459125ff0be1b4b6750196",
+        "0xebce97fe2ea1b156a64f20c9e34cc642"
+      ],
+      "handles": [
+        "0x2faeb7595e809da84c5e13edf319771ebbff78e8ffff0000000000007a690200",
+        "0x183b7c7ff67e464a7e95b0a38449660be71ebb56ecff0000000000007a690200",
+        "0x809e508ca0c87fd67db4b9ab9fded450208ae6dd13ff0000000000007a690200",
+        "0xd2ea398c72b489f92ff019a1a3a09c1ee0d45b1f2eff0000000000007a690200"
+      ]
+    }
+  ]
+}

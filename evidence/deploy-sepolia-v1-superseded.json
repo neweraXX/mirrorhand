@@ -1,0 +1,12 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "contract": "0xeD8dCb15773f9aBDd0C602311d51cbcc98AFf2A5",
+  "deployer": "0xBE8BCFBB873497E1E9D51dA7E4d9DC6Eced8ebbf",
+  "txHash": "0x7f2f60ccfe0ef1650cb948fd7d49655d71e78f4a12595adec7bd204a9df1aeb3",
+  "block": 12328103,
+  "gasUsed": "16178552",
+  "windows": { "accept": 900, "turn": 600, "pending": 300 },
+  "source": "app-l1 branch codex/l1-contract commit 9f1df16 (Mirrorhand.sol); read back from chain 13/12/2026: acceptWindow/turnWindow/pendingWindow = 900/600/300, nextGameId = 1",
+  "note": "First deploy script run threw on an over-strict bytecode compare (immutables) AFTER the tx was mined; address recovered from deployer nonce and verified by reading code and getters. Source not yet verified on Etherscan."
+}

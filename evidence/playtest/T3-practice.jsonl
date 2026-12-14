@@ -1,0 +1,120 @@
+{"i":1,"url":"/","thought":"I like the idea of helping someone with cards I can see, but I don't yet know what clues are allowed or how we score. I'll take the short lesson first.","action":"click","index":6,"control":"Learn in 60 s ↗"}
+{"i":2,"url":"/?screen=tutorial","thought":"So I can see Wick's cards but have to rely on Wick to learn mine. Building fireworks in rank order sounds like starting with 1, though I don't know how the tokens work yet.","action":"click","index":7,"control":"Ask Wick for a hint"}
+{"i":3,"url":"/?screen=tutorial","thought":"Card 2 says rank 1, so that seems like the one to play. The big button says “Play card 1” even though that card says “Not rank 1,” which nearly caught me out.","action":"click","index":9,"control":"Select your card 2"}
+{"i":4,"url":"/?screen=tutorial","thought":"Now the button matches the card I picked. I know it's a 1 even though I don't know its color, so I think it can start any empty firework.","action":"click","index":7,"control":"Play card 2"}
+{"i":5,"url":"/?screen=tutorial","thought":"We scored a point, which feels reassuring. Discarding gets a hint token back and replaces the card, but without a clue I don't know whether I'm throwing away something useful.","action":"click","index":7,"control":"Discard card 2"}
+{"i":6,"url":"/?screen=tutorial","thought":"I think I have the basics: build each color from 1 to 2, use hints carefully, and get at least 3 points before 14 shared turns end without losing all our lives. I still don't understand why this needs a blockchain; “wallet permissions” doesn't explain that to me yet.","action":"click","index":7,"control":"Try a full practice game"}
+{"i":7,"url":"/?screen=practice","thought":"Wick has a teal 1 that could start a firework, so I'll try giving a rank 1 hint. The explanation says “your 2 cards” under “Hint your partner,” which makes me unsure whose cards it means.","action":"click","index":15,"control":"Rank 1"}
+{"i":8,"url":"/?screen=practice","thought":"The preview correctly marks Wick's second card as a 1. I'll send that so Wick can play it safely.","action":"click","index":17,"control":"Give hint · 1 token"}
+{"i":9,"url":"/?screen=practice","thought":"That worked! Wick now has a blue 1, so the same hint could help us start another color, though I still know nothing about my own cards.","action":"click","index":17,"control":"Give hint · 1 token"}
+{"i":10,"url":"/?screen=practice","thought":"I'm puzzled that Wick discarded the teal 2 we needed instead of playing the blue 1 I hinted. Maybe knowing its color too will help.","action":"click","index":14,"control":"■ B"}
+{"i":11,"url":"/?screen=practice","thought":"This should tell Wick the card marked rank 1 is blue, and blue hasn't been started yet. I hope that makes the play clear.","action":"click","index":17,"control":"Give hint · 1 token"}
+{"i":12,"url":"/?screen=practice","thought":"We're only one point from the target, and Wick's new blue 2 could go on the blue 1. I'll hint blue again, although Wick may also need its rank now that it's a fresh card.","action":"click","index":17,"control":"Give hint · 1 token"}
+{"i":13,"error":"no json"}
+{"i":14,"error":"no json"}
+{"i":15,"error":"no json"}
+{"i":16,"error":"no json"}
+{"i":17,"error":"no json"}
+{"i":18,"error":"no json"}
+{"i":19,"error":"no json"}
+{"i":20,"error":"no json"}
+{"i":21,"error":"no json"}
+{"i":22,"error":"no json"}
+{"i":23,"error":"no json"}
+{"i":24,"error":"no json"}
+{"i":25,"error":"no json"}
+{"i":26,"error":"no json"}
+{"i":27,"error":"no json"}
+{"i":28,"error":"no json"}
+{"i":29,"error":"no json"}
+{"i":30,"error":"no json"}
+{"i":31,"error":"no json"}
+{"i":32,"error":"no json"}
+{"i":33,"error":"no json"}
+{"i":34,"error":"no json"}
+{"i":35,"error":"no json"}
+{"i":36,"error":"no json"}
+{"i":37,"error":"no json"}
+{"i":38,"error":"no json"}
+{"i":39,"error":"no json"}
+{"i":40,"error":"no json"}
+{"i":41,"error":"no json"}
+{"i":42,"error":"no json"}
+{"i":43,"error":"no json"}
+{"i":44,"error":"no json"}
+{"i":45,"error":"no json"}
+{"i":46,"error":"no json"}
+{"i":47,"error":"no json"}
+{"i":48,"error":"no json"}
+{"i":49,"error":"no json"}
+{"i":50,"error":"no json"}
+{"i":51,"error":"no json"}
+{"i":52,"error":"no json"}
+{"i":53,"error":"no json"}
+{"i":54,"error":"no json"}
+{"i":55,"error":"no json"}
+{"i":56,"error":"no json"}
+{"i":57,"error":"no json"}
+{"i":58,"error":"no json"}
+{"i":59,"error":"no json"}
+{"i":60,"error":"no json"}
+{"i":61,"error":"no json"}
+{"i":62,"error":"no json"}
+{"i":63,"error":"no json"}
+{"i":64,"error":"no json"}
+{"i":65,"error":"no json"}
+{"i":66,"error":"no json"}
+{"i":67,"error":"no json"}
+{"i":68,"error":"no json"}
+{"i":69,"error":"no json"}
+{"i":70,"error":"no json"}
+{"i":71,"error":"no json"}
+{"i":72,"error":"no json"}
+{"i":73,"error":"no json"}
+{"i":74,"error":"no json"}
+{"i":75,"error":"no json"}
+{"i":76,"error":"no json"}
+{"i":77,"error":"no json"}
+{"i":78,"error":"no json"}
+{"i":79,"error":"no json"}
+{"i":80,"error":"no json"}
+{"i":81,"error":"no json"}
+{"i":82,"error":"no json"}
+{"i":83,"error":"no json"}
+{"i":84,"error":"no json"}
+{"i":85,"error":"no json"}
+{"i":86,"error":"no json"}
+{"i":87,"error":"no json"}
+{"i":88,"error":"no json"}
+{"i":89,"error":"no json"}
+{"i":90,"error":"no json"}
+{"i":91,"error":"no json"}
+{"i":92,"error":"no json"}
+{"i":93,"error":"no json"}
+{"i":94,"error":"no json"}
+{"i":95,"error":"no json"}
+{"i":96,"error":"no json"}
+{"i":97,"error":"no json"}
+{"i":98,"error":"no json"}
+{"i":99,"error":"no json"}
+{"i":100,"error":"no json"}
+{"i":101,"error":"no json"}
+{"i":102,"error":"no json"}
+{"i":103,"error":"no json"}
+{"i":104,"error":"no json"}
+{"i":105,"error":"no json"}
+{"i":106,"error":"no json"}
+{"i":107,"error":"no json"}
+{"i":108,"error":"no json"}
+{"i":109,"error":"no json"}
+{"i":110,"error":"no json"}
+{"i":111,"error":"no json"}
+{"i":112,"error":"no json"}
+{"i":113,"error":"no json"}
+{"i":114,"error":"no json"}
+{"i":115,"error":"no json"}
+{"i":116,"error":"no json"}
+{"i":117,"error":"no json"}
+{"i":118,"error":"no json"}
+{"i":119,"error":"no json"}
+{"i":120,"error":"no json"}

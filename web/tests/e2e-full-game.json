@@ -1,0 +1,119 @@
+{
+  "startedAt": "2026-12-14T01:38:26.703Z",
+  "actions": [
+    {
+      "t": 4,
+      "a": "connected"
+    },
+    {
+      "t": 4,
+      "a": "clicked Play with Wick (create game tx)"
+    },
+    {
+      "t": 46,
+      "a": "game id 15"
+    },
+    {
+      "t": 71,
+      "a": "hint rank 1"
+    },
+    {
+      "t": 82,
+      "a": "declare discard"
+    },
+    {
+      "t": 118,
+      "a": "clicked Reveal & resolve"
+    },
+    {
+      "t": 201,
+      "a": "hint rank 1"
+    },
+    {
+      "t": 268,
+      "a": "clicked Reveal & resolve"
+    },
+    {
+      "t": 292,
+      "a": "declare discard"
+    },
+    {
+      "t": 320,
+      "a": "clicked Reveal & resolve"
+    },
+    {
+      "t": 330,
+      "a": "clicked Reveal & resolve"
+    },
+    {
+      "t": 388,
+      "a": "hint rank 1"
+    },
+    {
+      "t": 477,
+      "a": "declare discard"
+    },
+    {
+      "t": 491,
+      "a": "clicked Reveal & resolve"
+    },
+    {
+      "t": 560,
+      "a": "clicked Reveal & resolve"
+    },
+    {
+      "t": 577,
+      "a": "hint rank 1"
+    },
+    {
+      "t": 609,
+      "a": "declare discard"
+    },
+    {
+      "t": 620,
+      "a": "clicked Reveal & resolve"
+    },
+    {
+      "t": 679,
+      "a": "clicked Reveal & resolve"
+    },
+    {
+      "t": 695,
+      "a": "hint rank 1"
+    },
+    {
+      "t": 710,
+      "a": "declare discard"
+    },
+    {
+      "t": 766,
+      "a": "clicked Reveal & resolve"
+    },
+    {
+      "t": 829,
+      "a": "clicked Reveal & resolve"
+    },
+    {
+      "t": 870,
+      "a": "hint rank 1"
+    },
+    {
+      "t": 919,
+      "a": "clicked Reveal & resolve"
+    },
+    {
+      "t": 929,
+      "a": "ENDED: You made a little magic. | 14 / 14 turns 4 / 8 points ◉ 3 tokens ♡ 3 lives"
+    }
+  ],
+  "errors": [],
+  "gameId": "15",
+  "endedText": {
+    "h1": "You made a little magic.",
+    "stats": "14 / 14 turns 4 / 8 points ◉ 3 tokens ♡ 3 lives"
+  },
+  "ended": true,
+  "totalSeconds": 929,
+  "replayText": "Skip to game ◇ ◇ Mirrorhand How to play Practice Replay & Judge Sepolia · wallet offline Connect wallet Replay & Judge · no wallet needed Every move leaves a trail. Game ID Load replay Recent games #15 · Ended #14 · Ended #13 · Ended #12 · Ended #11 · Ended #10 · Ended #9 · Aborted #8 · Aborted #7 · Aborted #6 · Aborted #5 · Aborted #4 · Aborted Showing game #15 14 / 14 turns 4 / 8 points ◉ 3 tokens ♡ 3 lives Build the fireworks In rank order ◆ 2 ◆ 1 ◆ C 1 / 2 ● 2 ● 1 ● A 1 / 2 ▲ 2 ▲ 1 ▲ T 0 / 2 ■ 2 ■ 1 ■ B 2 / 2 Public event 27 / 27 · Block 12332879 0xF634…1177 played Coral 1. Firework raised. C 1 ◆ Coral · 1 Card 1 Played publicly 0x483f…8540 ↗ ‹ Replay event › Time between moves is unavailable: this chain interface supplies block numbers, without timestamps. Transaction pages contain block times. For the curious. And the judges. Replay is built from public game events. Unplayed hands stay hidden. Contract on Sepolia 0xF3dB2969403e10aB9Fd1A56A152F7EA1769D2913 ↗ The trust boundary Your wallet cannot directly decrypt your own hand with an independent partner. Hints can help you deduce it. Two wallets owned by one person, shared keys, or a teammate revealing cards are outside this model. If you play with Wick, Wick’s operator can technically read your cards. Wick runs outside your browser. Transaction timing and order reveal public intentions. Recheck the score npm run score -- 15 Command placeholder: the scoring script is being built separately. It recounts public events; it ",
+  "finishedAt": "2026-12-14T01:54:11.584Z"
+}
