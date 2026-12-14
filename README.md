@@ -1,6 +1,6 @@
 # Mirrorhand
 
-**A two-player co-op card game where you can see your teammate's cards but not your own, and your own wallet is not allowed to decrypt them.**
+**A two-player co-op card game where you can see your teammate's cards but not your own, and the contract grants your own wallet no permission to decrypt them.**
 
 > This project is not audited, endorsed or operated by Zama. Use at your own risk.
 
@@ -31,7 +31,7 @@ You and a teammate share one table. You each hold 2 cards. **You see your partne
 
 Why this needs confidentiality (**"would the game break if the state were public?" Yes**): with a transparent chain every card is readable from storage, so the core rule "you cannot see your own hand" cannot be enforced. A commit-reveal scheme could hide a hand from the world but not from its *owner*, and it needs a dealer who knows the deck; here the deployer and the site have no decryption permission, and only the other player's wallet can read a hand.
 
-**Fairness.** Cards come from the protocol's on-chain encrypted randomness (no player or operator chooses them). Every played or discarded card is revealed together with a KMS signature that the contract verifies (`FHE.checkSignatures`); `resolve` can be called by anyone, so a player cannot stall by refusing to reveal. Limits: we do not prove the randomness distribution, and deals are with replacement (the same card can appear twice).
+**Fairness.** Cards come from the protocol's on-chain encrypted randomness (no player or operator chooses them). Every played or discarded card is revealed together with a KMS signature that the contract verifies (`FHE.checkSignatures`); `resolve` can be called by anyone who pays the gas, so a player cannot stall just by refusing to reveal (it still needs the decryption service to be up; if nobody finishes a move, `claimTimeout` ends the game). Limits: the randomness is the protocol's, and we neither prove its distribution nor stop a player from abandoning a game they dislike, and deals are with replacement (the same card can appear twice).
 
 ## Rules (as deployed)
 
@@ -81,4 +81,4 @@ Live scripts read keys only from environment variables (`PK_A`, `PK_B`, `WICK_PK
 
 ## Known gaps
 
-No human playtest yet (only AI-agent playtests that ran about 12 real steps each before the agent provider's usage limit ended them). The five verified games were played by bots, not humans. Two Wick bots racing to `resolve` the same move print transient `wick_game_operation_failed` codes (the later call reverts harmlessly). Every move is a Sepolia transaction plus a decryption round trip (measured: transactions 10–20 s, decryption 4–8 s), so a full 14-turn game takes minutes: about 7 minutes bot against bot and 15.5 minutes through the web UI against Wick in the recorded run (a human thinks slower). Replay shows no timestamps between moves. No ERC-7984 token: the game is co-operative and has no stakes.
+Found by an independent adversarial review (static, 14 Dec): no blocking flaw in the contract, but (1) a hint is information: your partner can infer cards from the hints you ask for, and a hint carries two result bits (one per card); (2) Wick's `tick` scans all game ids every sweep and could be made to spend gas by someone spamming games, so Wick is a demo bot with no spend budget; (3) deadlines are soft and the constructor does not validate windows (deployed values are 900/600/300 s); (4) ACL/handle behaviour for several moves in the same block was not tested on Sepolia. No human playtest yet (only AI-agent playtests that ran about 12 real steps each before the agent provider's usage limit ended them). The five verified games were played by bots, not humans. Two Wick bots racing to `resolve` the same move print transient `wick_game_operation_failed` codes (the later call reverts harmlessly). Every move is a Sepolia transaction plus a decryption round trip (measured: transactions 10–20 s, decryption 4–8 s), so a full 14-turn game takes minutes: about 7 minutes bot against bot and 15.5 minutes through the web UI against Wick in the recorded run (a human thinks slower). Replay shows no timestamps between moves. No ERC-7984 token: the game is co-operative and has no stakes.
