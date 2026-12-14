@@ -89,8 +89,17 @@ export function useGame(api: ChainApi | null, id: bigint, wallet: string | null,
     operation.current = true;
     setBusy(label); setError('');
     try { const tx = await action(); if (token !== generation.current) return; setTransactions(prev => [tx, ...prev]); await refreshRef.current(); }
-    catch (e) { if (token === generation.current) setError(e instanceof Error ? e.message : 'Action failed. Refresh and try again.'); }
+    catch (e) {
+      if (token === generation.current) {
+        // Anyone may finish a pending move (Wick usually does it within seconds). If our reveal lost that race the
+        // move is already done, so a revert is not an error: refresh instead of scaring the player.
+        let benign = false;
+        if (api && /resolv|reveal/i.test(label)) { try { benign = (await api.getGame(id)).status !== 'Pending'; } catch { benign = false; } }
+        if (benign) await refreshRef.current();
+        else setError(e instanceof Error ? e.message : 'Action failed. Refresh and try again.');
+      }
+    }
     finally { if (token === generation.current) { operation.current = false; setBusy(''); } }
-  }, []);
+  }, [api, id]);
   return { game, events, cards, decrypting, hints, error, busy, transactions, run, refresh: () => refreshRef.current() };
 }

@@ -12,7 +12,7 @@ function lessonGame(): GameState {
 const stages = [
   { time: '0–15 s', title: 'A different kind of card game.', copy: 'You see Wick’s cards. Wick sees yours. Work together without turning your hand around.' },
   { time: '15–35 s', title: 'A hint is something you can trust.', copy: 'Wick says which of your cards are rank 1. Choose a matching card and play it to start a firework.' },
-  { time: '35–50 s', title: 'Sometimes the best move is to let go.', copy: 'Select a card and discard it. You get a hint token back, and a fresh card takes its place.' },
+  { time: '35–50 s', title: 'Sometimes the best move is to let go.', copy: 'Select a card and discard it. You get a hint token back, and a fresh card takes its place. Playing or discarding has two steps: you choose, then the card is revealed and checked. Anyone can do the second step, and Wick usually does it for you within seconds.' },
   { time: '50–60 s', title: 'Small hints. Shared fireworks.', copy: `Reach ${RULES.winScore} points with lives left at the end of ${RULES.turns} shared turns. A wrong play costs a life. You have ${RULES.lives}.` },
 ];
 export function Tutorial({ onPractice, onLive }: { onPractice: () => void; onLive: () => void }) {

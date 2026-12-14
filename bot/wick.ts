@@ -9,7 +9,7 @@ import {
   type Slot,
   type Rules,
 } from "../engine/game";
-import { riskPolicy, type Knowledge } from "../engine/policy";
+import { finalTurnGuard, riskPolicy, type Knowledge } from "../engine/policy";
 import { perspective, sameAddress } from "./roles";
 import { checkAbort } from "./async";
 import type { OperationContext } from "./telemetry";
@@ -171,7 +171,8 @@ export class Wick {
               checkAbort(options.signal);
               if (now > current.game.deadline) await this.chain.claimTimeout(id, context);
               else {
-                const decision = riskPolicy(knowledge, { ...current.game, status: "Active" }, this.riskThreshold, this.#rules);
+                const state = { ...current.game, status: "Active" as const };
+                const decision = finalTurnGuard(riskPolicy(knowledge, state, this.riskThreshold, this.#rules), knowledge, state, this.#rules);
                 if (decision.type === "Hint") await this.chain.hint(id, decision, context);
                 else await this.chain.declare(id, decision.slot, decision.type === "Play" ? 0 : 1, context);
               }

@@ -2,7 +2,8 @@ import {
   acceptGame, applyDiscard, applyHint, applyPlay, claimTimeout, newWaitingGame,
   playable, type GameState, type Player, type Slot,
 } from '@engine/game';
-import { riskPolicy as decide } from '@engine/policy'; // Wick/Practice teammate plays a calculated risk (>=50%) so hints feel acknowledged
+import { finalTurnGuard, riskPolicy } from '@engine/policy';
+const decide = (k: Parameters<typeof riskPolicy>[0], st: Parameters<typeof riskPolicy>[1]) => finalTurnGuard(riskPolicy(k, st), k, st); // Wick/Practice teammate plays a calculated risk (>=50%) so hints feel acknowledged
 import type { ChainApi, GameEvent, GameView, PendingView, TxInfo } from '../../chain/types';
 import { sameAddress } from '../rules';
 

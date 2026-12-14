@@ -69,7 +69,7 @@
     "contracts"
   ],
   "scripts": {
-    "l2:test": "TS_NODE_PROJECT=tsconfig.l2.json mocha --require ts-node/register engine/game.test.ts engine/sweep.test.ts bot/wick.test.ts bot/selfplay.test.ts",
+    "l2:test": "TS_NODE_PROJECT=tsconfig.l2.json mocha --require ts-node/register engine/game.test.ts engine/guard.test.ts engine/sweep.test.ts bot/wick.test.ts bot/selfplay.test.ts",
     "l2:typecheck": "tsc --noEmit --project tsconfig.l2.json",
     "l2:sim": "ts-node --project tsconfig.l2.json engine/sim.ts",
     "l2:sim:risk": "ts-node --project tsconfig.l2.json engine/sim.ts --risk",

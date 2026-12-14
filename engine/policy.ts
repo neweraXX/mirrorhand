@@ -101,3 +101,19 @@ export function riskPolicy(
   const slot: Slot = probabilities[1] > probabilities[0] ? 1 : 0;
   return probabilities[slot] >= riskThreshold ? { type: "Play", slot } : standard;
 }
+
+/**
+ * On the last shared turn a hint can never be used by anyone, so it only wastes the move. Play the likeliest card if a life can be
+ * spared, otherwise discard. Used by Wick and the Practice teammate (an agent playtest saw Wick hint on the final turn).
+ */
+export function finalTurnGuard(
+  decision: Decision,
+  knowledge: Knowledge,
+  state: PublicState,
+  rules: Rules = DEFAULT_RULES,
+): Decision {
+  if (decision.type !== "Hint" || state.turn !== rules.turns - 1) return decision;
+  const p = knowledge.own.map((cards) => playableProbability(cards, state));
+  const slot: Slot = p[1] > p[0] ? 1 : 0;
+  return state.lives >= 2 && p[slot] > 0 ? { type: "Play", slot } : { type: "Discard", slot };
+}

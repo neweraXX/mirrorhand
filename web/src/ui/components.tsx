@@ -18,7 +18,7 @@ export function Card({ card, hidden = false, loading = false, slot, selected, on
     <span className="slot-label">Card {slot + 1}{selected ? ' · selected' : ''}</span>
   </>;
   return <div className="card-unit">{onSelect ? <button className="card-select" onClick={onSelect} aria-pressed={selected} aria-label={`Select your card ${slot + 1}`}>{content}</button> : <div aria-label={hidden ? `Your card ${slot + 1}, face down` : card == null ? `Partner card ${slot + 1}, ${loading ? 'decrypting' : 'not revealed'}` : `${suit!.name} rank ${rank(card)}`}>{content}</div>}
-    {hidden && <div className="hint-history">{hints.length ? hints.map((h, i) => <span className="hint-label" key={`${h.tx}-${i}`}>{h.matches ? '' : 'Not '}{h.byColor ? `${SUITS[h.value].shape} ${SUITS[h.value].name}` : `rank ${h.value}`}</span>) : <span className="muted">No hints yet</span>}</div>}
+    {hidden && <div className="hint-history">{hints.length ? hints.filter((h, i) => hints.findIndex(x => x.byColor === h.byColor && x.value === h.value && x.matches === h.matches) === i).map((h, i) => <span className="hint-label" key={`${h.tx}-${i}`}>{h.matches ? '' : 'Not '}{h.byColor ? `${SUITS[h.value].shape} ${SUITS[h.value].name}` : `rank ${h.value}`}</span>) : <span className="muted">No hints yet</span>}</div>}
   </div>;
 }
 export function Fireworks({ values }: { values: readonly number[] }) {
@@ -30,7 +30,7 @@ export function Fireworks({ values }: { values: readonly number[] }) {
   })}</div></section>;
 }
 export function Stats({ game, seconds }: { game: Pick<GameView, 'turn' | 'score' | 'tokens' | 'lives'>; seconds?: number }) {
-  return <div className="stats"><span><strong>{game.turn}</strong> / {RULES.turns} turns</span><span><strong>{game.score}</strong> / {RULES.maxScore} points</span><span title="Hint tokens"><strong>◉ {game.tokens}</strong> {game.tokens === 1 ? 'token' : 'tokens'}</span><span className="lives" key={game.lives}><strong>♡ {game.lives}</strong> {game.lives === 1 ? 'life' : 'lives'}</span>{seconds !== undefined && <span className={seconds < 60 ? 'danger-text' : ''}>{seconds <= 0 ? 'Time expired' : `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')} left`}</span>}</div>;
+  return <div className="stats"><span><strong>{game.turn}</strong> / {RULES.turns} turns</span><span title={`Reach ${RULES.winScore} points to win; ${RULES.maxScore} is the maximum`}><strong>{game.score}</strong> points <span className="muted">(win at {RULES.winScore})</span></span><span title="Hint tokens"><strong>◉ {game.tokens}</strong> {game.tokens === 1 ? 'token' : 'tokens'}</span><span className="lives" key={game.lives}><strong>♡ {game.lives}</strong> {game.lives === 1 ? 'life' : 'lives'}</span>{seconds !== undefined && <span className={seconds < 60 ? 'danger-text' : ''}>{seconds <= 0 ? 'Time expired' : `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')} left for this step`}</span>}</div>;
 }
 export function eventDescription(event: GameEvent, wallet?: string | null): string {
   const actor = 'player' in event ? wallet ? event.player.toLowerCase() === wallet.toLowerCase() ? 'You' : 'Partner' : shortAddress(event.player) : '';
