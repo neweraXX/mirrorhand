@@ -8,7 +8,8 @@ You and a teammate share one table. You each hold 2 cards. **You see your partne
 
 - **Network:** Ethereum Sepolia testnet
 - **Contract:** [`0xF3dB2969403e10aB9Fd1A56A152F7EA1769D2913`](https://sepolia.etherscan.io/address/0xF3dB2969403e10aB9Fd1A56A152F7EA1769D2913) (rules 14 turns, win with 3 points, 4 hint tokens, 3 lives)
-- **Live demo:** _(link added when published)_ · works without a wallet for the lesson, Practice and Replay
+- **Live demo:** https://neweraxx.github.io/mirrorhand/ · works without a wallet for the lesson, Practice and Replay
+- **Code:** https://github.com/neweraXX/mirrorhand
 - **Wick:** a bot teammate run by this project, so you can play alone (see *Trust model*)
 
 ## Judge quickstart (5 minutes)
