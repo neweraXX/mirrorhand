@@ -1,0 +1,1 @@
+function t(){var r;const e=import.meta.url;return typeof e=="string"&&e.length>0?e:typeof process<"u"&&typeof((r=process.versions)==null?void 0:r.node)=="string"&&typeof __filename=="string"&&typeof require=="function"?require("node:url").pathToFileURL(__filename).href:e}const o=t();export{o as wasmBaseUrl};
